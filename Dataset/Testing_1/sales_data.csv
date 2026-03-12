@@ -1,0 +1,19 @@
+date,order_id,product,category,region,revenue,quantity
+2023-01-05,ORD001,Product A,Software,India,120000,10
+2023-01-18,ORD002,Product B,Software,India,80000,8
+2023-02-02,ORD003,Product A,Software,India,130000,11
+2023-02-15,ORD004,Product C,Services,India,50000,5
+2023-03-01,ORD005,Product A,Software,India,150000,12
+2023-03-20,ORD006,Product B,Software,India,70000,7
+2023-04-10,ORD007,Product A,Software,India,160000,13
+2023-04-22,ORD008,Product C,Services,India,60000,6
+2023-05-05,ORD009,Product A,Software,India,170000,14
+2023-05-18,ORD010,Product B,Software,India,75000,7
+2023-06-02,ORD011,Product A,Software,India,180000,15
+2023-06-19,ORD012,Product C,Services,India,65000,6
+2024-01-07,ORD013,Product A,Software,India,200000,16
+2024-01-20,ORD014,Product B,Software,India,90000,9
+2024-02-05,ORD015,Product A,Software,India,210000,17
+2024-02-22,ORD016,Product C,Services,India,70000,7
+2024-03-03,ORD017,Product A,Software,India,230000,18
+2024-03-19,ORD018,Product B,Software,India,95000,9

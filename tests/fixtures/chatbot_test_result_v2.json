@@ -1,0 +1,15 @@
+{
+  "data_coverage": "PARTIAL",
+  "observations": [
+    "I encountered an issue. Please try again!"
+  ],
+  "conclusions": [],
+  "cannot_conclude": [],
+  "risks_opportunities": [],
+  "recommended_next_data": [],
+  "response_type": "TEXT",
+  "chart_spec": null,
+  "suggested_questions": [],
+  "message": "I encountered an issue. Please try again!",
+  "confidence": "LOW"
+}

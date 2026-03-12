@@ -1,0 +1,1201 @@
+Product_ID,Sale_Date,Sales_Rep,Region,Sales_Amount,Quantity_Sold,Product_Category,Unit_Cost,Unit_Price,Customer_Type,Discount,Payment_Method,Sales_Channel
+6442,23-07-2023,Amit,South,204950.64,4,Electronics,44518.0,56106.08,Returning,0.09,Bank Transfer,Online
+4246,13-08-2023,Riya,East,186523.84,6,Electronics,20936.54,31957.6,New,0.03,UPI,Online
+5384,05-06-2023,Riya,West,6365.36,6,Food,770.01,1225.45,New,0.13,UPI,Retail
+4002,18-08-2023,Neha,East,2003.2,2,Food,885.22,1209.03,New,0.17,Bank Transfer,Online
+6948,11-12-2023,Neha,North,9515.54,7,Food,1178.78,1590.81,Returning,0.15,UPI,Online
+8460,12-03-2023,Arjun,East,58903.69,8,Accessories,5586.98,8281.72,Returning,0.11,Cash,Retail
+4510,05-03-2023,Riya,West,4907.57,5,Food,855.17,1147.06,New,0.14,UPI,Retail
+4426,14-10-2023,Neha,West,11041.74,6,Accessories,1558.82,1911.39,Returning,0.04,UPI,Retail
+5605,23-08-2023,Arjun,West,9695.1,4,Food,2154.09,2822.22,New,0.14,Bank Transfer,Retail
+1231,07-03-2023,Riya,East,222348.57,8,Furniture,22978.18,28128.74,New,0.01,Cash,Retail
+4945,22-11-2023,Arjun,North,24127.2,6,Accessories,3244.0,4270.71,Returning,0.06,UPI,Retail
+6848,27-07-2023,Neha,East,131044.79,3,Electronics,39221.54,52338.12,Returning,0.17,UPI,Retail
+9288,27-09-2023,David,North,162709.82,4,Electronics,36275.74,44958.36,New,0.1,Credit Card,Retail
+2289,07-01-2023,Amit,South,29241.27,7,Accessories,3782.44,4845.82,New,0.14,Bank Transfer,Online
+4012,10-04-2023,Neha,South,2336.54,1,Clothing,1595.63,2468.71,New,0.05,Cash,Online
+5652,23-01-2023,Arjun,East,149458.21,4,Electronics,29156.93,37734.78,Returning,0.01,Bank Transfer,Online
+9644,20-11-2023,Arjun,West,2357.17,1,Clothing,1846.25,2566.66,Returning,0.08,UPI,Retail
+7527,15-11-2023,Riya,South,34927.87,3,Electronics,9485.48,13474.46,New,0.14,Credit Card,Online
+2435,06-02-2023,Riya,North,5831.62,7,Accessories,628.15,845.96,New,0.02,Bank Transfer,Retail
+9216,18-10-2023,Arjun,East,5226.58,5,Accessories,723.21,1134.69,New,0.08,Cash,Online
+6250,11-08-2023,David,East,38292.77,7,Accessories,5062.88,6531.98,Returning,0.16,Bank Transfer,Online
+7242,19-07-2023,Amit,West,42566.24,5,Furniture,6759.32,10178.74,Returning,0.16,Credit Card,Online
+5149,16-05-2023,Neha,East,167070.74,7,Furniture,21165.12,28243.07,New,0.15,Cash,Retail
+3154,31-03-2023,Arjun,West,2160.26,4,Accessories,388.11,596.63,Returning,0.09,Credit Card,Retail
+7966,09-08-2023,Neha,West,72366.64,2,Furniture,27485.92,39411.57,New,0.08,Bank Transfer,Retail
+8848,05-03-2023,Arjun,West,39051.22,4,Furniture,9136.84,11204.27,New,0.13,UPI,Retail
+6869,15-04-2023,Riya,West,53111.64,8,Accessories,5438.76,7303.07,New,0.09,UPI,Retail
+1404,04-09-2023,Riya,West,238794.87,5,Electronics,39907.28,53193.51,Returning,0.1,Bank Transfer,Online
+3518,06-11-2023,Arjun,West,32849.07,6,Accessories,3998.37,5716.37,Returning,0.04,Cash,Retail
+4043,08-12-2023,Neha,North,2291.89,1,Food,1951.79,2457.45,New,0.07,Cash,Online
+1108,29-11-2023,Arjun,North,81140.0,5,Furniture,11700.81,18329.58,Returning,0.11,Cash,Retail
+8827,01-07-2023,Arjun,West,247926.94,7,Electronics,28009.63,38328.07,Returning,0.08,UPI,Retail
+5767,18-06-2023,Amit,East,7172.84,7,Food,802.85,1181.26,New,0.13,UPI,Retail
+4701,06-09-2023,Arjun,West,25250.02,3,Accessories,5716.04,8487.11,Returning,0.01,Credit Card,Online
+9711,06-12-2023,Arjun,North,25269.78,8,Clothing,2593.31,3684.95,New,0.14,Cash,Retail
+3551,09-10-2023,Neha,South,49295.4,3,Electronics,15169.29,19028.13,New,0.14,Cash,Retail
+6915,31-10-2023,David,South,12909.37,5,Food,2095.74,2608.5,New,0.01,UPI,Online
+2606,26-07-2023,David,North,23013.35,8,Food,1931.61,2996.92,Returning,0.04,Cash,Online
+7624,02-01-2023,Riya,West,12236.55,6,Clothing,1939.11,2461.97,New,0.17,Cash,Retail
+8333,10-09-2023,Riya,South,5912.66,2,Clothing,2351.41,3301.17,New,0.1,Bank Transfer,Retail
+7589,23-07-2023,Riya,South,6193.66,7,Food,624.92,1003.15,Returning,0.12,Cash,Online
+3376,26-07-2023,Arjun,South,44444.72,4,Electronics,7430.04,11680.98,New,0.05,UPI,Retail
+2570,03-05-2023,Arjun,North,204565.57,7,Furniture,22236.06,29751.93,New,0.02,Cash,Online
+1896,08-04-2023,Arjun,North,249054.99,7,Electronics,28686.55,43096.1,New,0.17,Bank Transfer,Online
+8763,10-10-2023,Riya,East,23658.53,3,Accessories,5939.4,8305.15,Returning,0.05,Bank Transfer,Online
+1939,31-10-2023,Neha,South,19969.91,8,Accessories,2351.68,2917.58,New,0.14,UPI,Online
+7412,06-06-2023,Neha,North,16235.41,2,Furniture,6461.57,9034.52,New,0.1,UPI,Retail
+7854,29-04-2023,Arjun,West,36471.46,2,Furniture,13610.07,21481.41,Returning,0.15,Credit Card,Retail
+4493,10-01-2023,Amit,East,955.96,3,Food,243.57,347.98,Returning,0.08,Bank Transfer,Retail
+2911,07-05-2023,Riya,East,19881.0,1,Furniture,15462.05,23805.89,New,0.16,Credit Card,Online
+2679,27-08-2023,Arjun,South,15052.1,8,Food,1431.53,1980.79,New,0.05,UPI,Online
+1177,04-10-2023,Amit,South,20503.92,5,Clothing,3076.91,4172.14,New,0.02,UPI,Retail
+6634,01-03-2023,Amit,North,29768.83,7,Clothing,3202.34,4284.86,Returning,0.01,Bank Transfer,Retail
+1989,18-11-2023,Neha,North,60534.41,8,Electronics,5923.07,8359.21,Returning,0.09,Bank Transfer,Online
+5825,17-07-2023,Riya,South,138086.14,6,Furniture,15830.51,23363.39,Returning,0.01,Bank Transfer,Retail
+8505,24-02-2023,Neha,North,62180.51,4,Furniture,13413.49,16718.69,New,0.07,Cash,Retail
+1573,04-09-2023,David,South,200248.15,4,Electronics,41730.35,56610.18,Returning,0.12,Bank Transfer,Online
+8940,06-03-2023,Arjun,North,861.11,6,Food,112.87,153.07,Returning,0.06,Bank Transfer,Online
+1044,13-01-2023,Riya,West,168359.65,8,Furniture,18459.69,23587.67,New,0.11,UPI,Retail
+9084,19-06-2023,Arjun,South,153244.07,4,Electronics,25360.01,39376.69,New,0.03,UPI,Retail
+3949,24-06-2023,Arjun,South,11018.86,7,Food,1292.83,1650.16,Returning,0.05,Bank Transfer,Retail
+4797,28-12-2023,David,West,255162.22,5,Electronics,38917.69,54672.23,New,0.07,Cash,Online
+2631,11-02-2023,Arjun,South,13802.94,4,Accessories,2830.19,3861.88,New,0.11,UPI,Online
+2997,28-09-2023,Riya,North,257699.07,6,Electronics,36416.28,48725.74,New,0.12,UPI,Online
+2350,11-07-2023,David,West,20383.19,2,Furniture,8636.73,11625.36,Returning,0.12,Cash,Online
+1112,09-03-2023,Neha,West,1011.5,1,Clothing,866.85,1232.15,New,0.18,Cash,Online
+3577,28-01-2023,Amit,North,3788.26,1,Accessories,2432.38,3844.56,New,0.01,Credit Card,Online
+9369,10-09-2023,Riya,South,50789.57,8,Accessories,4869.07,7422.77,Returning,0.14,UPI,Online
+5690,24-12-2023,Riya,South,6921.44,4,Food,1315.32,1795.21,Returning,0.04,UPI,Online
+6787,31-08-2023,Neha,North,20971.74,2,Electronics,7025.74,10926.24,Returning,0.04,Credit Card,Online
+6336,23-08-2023,Arjun,East,275977.03,7,Electronics,32253.18,41814.38,New,0.06,UPI,Retail
+2271,08-02-2023,Riya,South,31284.46,4,Accessories,6602.58,8199.32,Returning,0.05,Cash,Online
+5485,03-01-2023,Neha,West,45349.43,3,Furniture,12889.44,16223.12,Returning,0.07,Cash,Online
+3238,08-12-2023,David,South,6716.96,3,Accessories,1676.97,2280.35,Returning,0.02,Credit Card,Online
+5527,02-03-2023,Neha,North,6123.49,3,Food,1651.1,2131.07,Returning,0.04,Cash,Retail
+9718,03-05-2023,Riya,North,60678.57,5,Electronics,9293.7,13790.57,Returning,0.12,Bank Transfer,Online
+8253,16-12-2023,Riya,North,392706.74,8,Electronics,43592.69,55300.66,Returning,0.11,Credit Card,Retail
+4813,16-03-2023,Arjun,West,11293.45,2,Clothing,4235.99,5894.49,New,0.04,UPI,Online
+7791,20-03-2023,Arjun,East,12799.69,5,Food,2078.75,2938.5,Returning,0.13,UPI,Online
+2991,11-07-2023,Neha,North,16451.0,3,Clothing,4675.16,5732.1,New,0.04,Cash,Online
+2202,02-08-2023,Neha,East,686.9,2,Food,318.02,390.35,New,0.12,Credit Card,Online
+3078,14-02-2023,Riya,East,12048.65,5,Food,2230.09,2729.31,New,0.12,Bank Transfer,Online
+4785,20-11-2023,Arjun,East,10619.42,7,Accessories,1227.08,1704.46,Returning,0.11,Cash,Online
+8041,20-02-2023,Riya,West,332987.55,8,Electronics,34443.28,43231.5,Returning,0.04,Credit Card,Retail
+3869,20-07-2023,Neha,West,27388.71,8,Accessories,2304.78,3542.4,Returning,0.03,Cash,Retail
+1228,30-12-2023,Amit,North,37344.41,5,Accessories,5874.89,8128.48,Returning,0.08,Bank Transfer,Online
+6650,06-06-2023,Neha,West,4862.86,1,Accessories,4190.77,5390.67,Returning,0.1,Bank Transfer,Retail
+8118,22-01-2023,Neha,East,7976.48,6,Food,1047.18,1350.25,New,0.02,Cash,Online
+5927,11-02-2023,Arjun,North,80918.94,5,Electronics,11659.76,16558.76,New,0.02,UPI,Online
+9875,28-11-2023,David,North,140239.75,8,Furniture,14869.55,19731.62,New,0.11,Cash,Online
+7277,03-09-2023,Riya,West,30652.53,8,Clothing,3641.24,4463.2,Returning,0.14,UPI,Online
+8352,04-02-2023,Amit,West,47309.23,7,Furniture,5113.87,7417.26,Returning,0.09,Credit Card,Online
+3217,20-08-2023,Arjun,West,7005.57,1,Furniture,6008.72,7428.75,Returning,0.06,UPI,Retail
+9152,22-07-2023,Riya,North,38162.62,1,Furniture,26179.84,38859.63,Returning,0.02,Cash,Retail
+8045,20-08-2023,David,East,2078.1,3,Food,570.1,806.31,Returning,0.14,Credit Card,Online
+2960,13-09-2023,David,North,2988.0,4,Accessories,727.38,887.46,Returning,0.16,UPI,Online
+1162,30-03-2023,David,West,16393.99,6,Clothing,2182.89,3314.58,Returning,0.18,UPI,Online
+7579,30-04-2023,Neha,South,3619.44,1,Clothing,2856.32,4014.6,New,0.1,Cash,Online
+5817,18-02-2023,Neha,East,92136.26,4,Furniture,18240.18,25589.14,Returning,0.1,UPI,Online
+5700,13-02-2023,David,West,42256.18,7,Accessories,4543.42,6349.53,Returning,0.05,Credit Card,Online
+3787,03-09-2023,Amit,East,202657.68,8,Furniture,20886.64,30780.68,Returning,0.18,UPI,Online
+3603,10-01-2023,David,South,287320.54,7,Electronics,32274.18,41934.8,Returning,0.02,Cash,Online
+5018,30-03-2023,Amit,South,3818.93,1,Accessories,2959.08,3857.67,Returning,0.01,UPI,Online
+5109,06-07-2023,Arjun,West,206650.82,6,Electronics,27447.45,36615.5,New,0.06,Cash,Online
+5625,08-11-2023,Neha,South,2629.86,1,Accessories,2254.08,2820.06,New,0.07,Credit Card,Retail
+1133,01-03-2023,Arjun,East,12408.44,4,Accessories,2714.44,3782.99,Returning,0.18,Bank Transfer,Retail
+5380,18-05-2023,Riya,North,148264.19,5,Furniture,22109.55,30952.7,Returning,0.04,UPI,Retail
+4110,02-11-2023,Arjun,North,84080.41,5,Furniture,13201.66,18070.9,Returning,0.07,Cash,Retail
+3770,01-03-2023,Neha,North,75781.0,3,Electronics,22856.13,28314.94,Returning,0.11,Cash,Retail
+4902,18-12-2023,Riya,North,126751.94,5,Furniture,22784.83,30685.01,Returning,0.17,Credit Card,Online
+6463,14-05-2023,Riya,East,74991.93,8,Furniture,7288.63,10908.52,New,0.14,Cash,Retail
+4623,04-02-2023,Arjun,North,168863.28,6,Furniture,20890.7,28930.79,Returning,0.03,Bank Transfer,Online
+7667,26-04-2023,Neha,South,5416.0,3,Clothing,1485.6,1960.84,Returning,0.08,Credit Card,Retail
+8426,06-06-2023,Riya,North,100562.13,2,Electronics,39280.9,50860.7,New,0.01,Credit Card,Online
+5785,25-11-2023,Riya,North,167615.51,5,Furniture,26670.43,35051.59,New,0.04,Bank Transfer,Retail
+7116,24-03-2023,Arjun,East,16076.33,3,Accessories,4229.46,5727.55,Returning,0.06,Credit Card,Online
+8282,15-12-2023,Amit,East,112899.0,4,Electronics,21759.08,30518.97,New,0.08,UPI,Retail
+3625,05-07-2023,Riya,East,28655.74,8,Clothing,3052.93,3833.28,Returning,0.07,Cash,Retail
+9755,16-10-2023,Riya,South,199019.63,6,Electronics,25462.38,36630.3,New,0.09,UPI,Retail
+1382,06-11-2023,Riya,North,7534.51,3,Food,2318.46,2977.59,Returning,0.16,Cash,Online
+6715,11-06-2023,Arjun,South,197406.1,5,Electronics,35661.6,46942.93,New,0.16,Cash,Online
+3147,03-09-2023,David,West,42741.77,6,Accessories,5615.12,7487.47,Returning,0.05,Credit Card,Online
+6158,30-06-2023,Riya,West,4965.43,2,Food,2050.12,2595.46,Returning,0.04,UPI,Online
+4157,07-06-2023,Amit,West,9140.11,8,Clothing,800.0,1162.99,New,0.02,Cash,Retail
+9927,01-08-2023,Neha,North,101168.63,2,Electronics,36244.33,54278.84,Returning,0.07,Credit Card,Online
+5746,21-03-2023,Riya,North,361671.19,8,Electronics,31276.89,49432.06,Returning,0.09,Credit Card,Retail
+1177,19-04-2023,Riya,East,14412.81,7,Clothing,1518.19,2209.89,New,0.07,UPI,Retail
+2416,02-08-2023,David,South,4333.17,6,Food,488.22,745.14,Returning,0.03,UPI,Retail
+5068,24-07-2023,David,South,32678.39,6,Clothing,4068.62,5814.43,New,0.06,Cash,Online
+1159,19-01-2023,David,East,6751.48,4,Food,1304.95,2032.07,Returning,0.17,UPI,Online
+1624,02-04-2023,Amit,East,24356.45,2,Furniture,10772.74,13398.45,New,0.09,UPI,Online
+7853,08-09-2023,Arjun,East,175669.79,7,Furniture,19797.06,29287.41,Returning,0.14,UPI,Retail
+8971,12-09-2023,Riya,West,10003.3,3,Clothing,2522.12,3904.45,New,0.15,Cash,Online
+1067,30-04-2023,Neha,South,3036.4,7,Food,394.29,499.96,Returning,0.13,UPI,Retail
+1020,29-05-2023,David,North,218395.8,4,Electronics,38261.74,59257.35,New,0.08,Cash,Retail
+4046,26-12-2023,David,West,51943.25,1,Electronics,47211.06,59504.23,Returning,0.13,Credit Card,Online
+7595,05-10-2023,Amit,West,7356.24,5,Clothing,1134.48,1669.07,Returning,0.12,Bank Transfer,Retail
+9713,19-12-2023,Arjun,South,7499.84,3,Clothing,2114.66,3038.67,Returning,0.18,Bank Transfer,Retail
+3055,07-05-2023,David,South,24570.33,5,Clothing,3995.7,5821.11,Returning,0.16,UPI,Retail
+4072,02-06-2023,Neha,East,36740.46,8,Clothing,3426.81,4887.5,New,0.06,Bank Transfer,Online
+7338,10-09-2023,David,East,13779.1,8,Accessories,1351.06,1992.44,Returning,0.14,Bank Transfer,Online
+5744,13-04-2023,Arjun,West,59889.29,8,Accessories,5323.06,7719.73,Returning,0.03,Credit Card,Retail
+8704,02-01-2023,David,North,1448.74,1,Clothing,1280.96,1633.59,New,0.11,UPI,Retail
+4094,11-02-2023,Amit,East,23470.08,6,Clothing,3467.99,4314.51,Returning,0.09,Bank Transfer,Online
+1783,06-12-2023,Neha,South,31463.74,7,Furniture,4103.63,5158.21,New,0.13,Bank Transfer,Online
+1719,24-05-2023,David,West,9732.73,5,Clothing,1589.24,2175.92,Returning,0.11,UPI,Online
+4938,23-12-2023,David,East,6017.36,3,Clothing,1664.29,2423.69,New,0.17,Bank Transfer,Online
+2458,01-03-2023,David,North,2840.56,1,Clothing,2108.49,3189.97,Returning,0.11,UPI,Retail
+7613,12-11-2023,Arjun,South,6573.81,3,Clothing,1490.46,2354.0,Returning,0.07,Bank Transfer,Online
+9547,16-09-2023,Riya,South,9415.33,2,Clothing,3064.03,4801.06,Returning,0.02,Credit Card,Retail
+3348,22-08-2023,Amit,South,224946.25,5,Electronics,32470.0,46399.21,Returning,0.03,Credit Card,Retail
+6112,30-10-2023,David,West,8234.69,1,Furniture,5593.71,8482.67,New,0.03,Bank Transfer,Retail
+3989,05-10-2023,Neha,West,246882.59,8,Electronics,19687.63,31565.06,New,0.02,Cash,Online
+3498,06-03-2023,Riya,West,16679.19,3,Clothing,4319.47,6316.49,Returning,0.12,Bank Transfer,Online
+6008,17-03-2023,Arjun,East,194124.74,5,Electronics,28628.5,45427.96,New,0.15,Credit Card,Online
+7159,17-08-2023,Amit,East,73211.67,8,Furniture,6725.03,9603.89,New,0.05,Credit Card,Retail
+8038,22-10-2023,Arjun,South,339.78,1,Food,282.04,386.26,Returning,0.12,UPI,Online
+6114,02-10-2023,Arjun,West,9892.85,2,Accessories,4300.5,5709.38,New,0.13,Bank Transfer,Online
+2396,14-05-2023,David,West,1534.28,1,Food,1287.68,1786.1,Returning,0.14,UPI,Retail
+1417,22-01-2023,David,South,112668.27,4,Furniture,23878.17,29153.77,New,0.03,Cash,Online
+5729,31-01-2023,Riya,North,10544.7,6,Accessories,1522.5,1949.94,New,0.1,UPI,Online
+7435,18-11-2023,David,South,144154.07,4,Electronics,34150.07,43767.71,Returning,0.18,Cash,Online
+4130,15-10-2023,Arjun,East,189805.93,7,Furniture,23641.84,32986.06,Returning,0.18,UPI,Online
+4819,11-06-2023,Amit,North,58677.36,3,Furniture,16202.93,20023.84,New,0.02,Cash,Retail
+7599,12-10-2023,David,West,244646.89,7,Electronics,30836.12,40958.38,Returning,0.15,Cash,Online
+3899,29-10-2023,Arjun,South,974.67,1,Food,895.74,1160.82,New,0.16,Bank Transfer,Retail
+3128,25-10-2023,Amit,West,106219.61,3,Electronics,29999.62,41806.02,Returning,0.15,UPI,Online
+1474,06-12-2023,Arjun,East,13725.34,8,Accessories,1272.95,1738.29,Returning,0.01,Bank Transfer,Online
+4692,17-01-2023,Amit,West,6037.98,1,Accessories,4697.35,6399.88,Returning,0.06,Cash,Retail
+2595,23-12-2023,Amit,East,3261.13,5,Food,506.16,703.06,New,0.07,Bank Transfer,Retail
+7986,17-05-2023,David,South,83332.37,3,Furniture,23678.8,30139.64,New,0.08,UPI,Online
+8192,11-04-2023,Riya,South,4542.04,2,Food,1727.98,2636.46,New,0.14,Credit Card,Retail
+7298,29-12-2023,Neha,West,15932.02,4,Clothing,3300.32,4481.07,New,0.11,UPI,Online
+1022,17-12-2023,David,East,4115.23,3,Clothing,1117.63,1473.95,Returning,0.07,Credit Card,Online
+4247,21-12-2023,David,West,31617.12,5,Furniture,4706.55,6495.32,New,0.03,Cash,Online
+1107,27-05-2023,Arjun,East,20617.95,4,Clothing,3665.11,5842.33,New,0.12,UPI,Online
+6116,07-01-2023,David,West,93616.47,6,Furniture,13478.07,17116.11,New,0.09,Cash,Retail
+2991,16-11-2023,Riya,North,32952.76,8,Accessories,2688.31,4174.59,New,0.01,Credit Card,Online
+7778,02-06-2023,Riya,West,3083.47,4,Clothing,593.47,804.78,New,0.04,Bank Transfer,Retail
+1044,26-07-2023,Amit,South,15906.01,3,Accessories,4458.81,5973.06,Returning,0.11,Cash,Retail
+8858,22-01-2023,Arjun,North,58225.79,6,Furniture,7820.4,10795.18,Returning,0.1,Bank Transfer,Online
+5098,03-03-2023,David,North,2146.98,3,Accessories,511.3,821.29,Returning,0.13,Cash,Online
+1234,19-03-2023,David,North,74281.07,7,Furniture,8434.2,11577.79,Returning,0.08,Bank Transfer,Retail
+4021,19-01-2023,Neha,West,90302.38,3,Electronics,22500.53,32851.49,New,0.08,Credit Card,Retail
+6069,25-08-2023,Amit,East,5014.3,1,Clothing,3444.38,5481.72,New,0.09,Bank Transfer,Online
+5128,30-01-2023,Neha,West,133309.05,7,Furniture,16352.53,20494.89,New,0.07,Bank Transfer,Retail
+9289,02-05-2023,Riya,East,93514.56,3,Furniture,26067.42,34349.46,New,0.09,Bank Transfer,Online
+8021,07-09-2023,Riya,South,14603.3,7,Clothing,1428.26,2108.49,New,0.01,UPI,Online
+7535,11-06-2023,Amit,West,9930.04,2,Accessories,3136.44,5047.22,New,0.02,Credit Card,Retail
+1255,18-07-2023,Arjun,North,136205.83,6,Furniture,17896.16,22740.92,New,0.0,Bank Transfer,Retail
+3151,03-02-2023,David,East,165519.9,6,Electronics,24470.65,32465.45,Returning,0.15,Credit Card,Online
+7302,03-02-2023,Neha,West,176548.19,8,Electronics,16175.69,22593.09,New,0.02,UPI,Retail
+5045,14-06-2023,Neha,East,3669.14,1,Accessories,3396.88,4179.83,Returning,0.12,Credit Card,Online
+2037,29-07-2023,Riya,South,35736.19,3,Furniture,10484.29,13666.58,Returning,0.13,UPI,Retail
+1872,29-07-2023,Amit,West,308687.61,8,Electronics,31810.27,40853.87,New,0.06,Credit Card,Online
+4750,16-04-2023,Amit,West,54223.53,7,Accessories,6473.85,7983.02,New,0.03,UPI,Online
+6722,15-12-2023,Riya,East,3561.25,4,Clothing,611.72,894.39,Returning,0.0,Cash,Online
+9506,17-10-2023,Riya,North,28209.72,1,Furniture,21692.69,31941.15,New,0.12,Cash,Retail
+1552,29-08-2023,Amit,East,32303.67,6,Furniture,4962.27,6299.49,New,0.15,Cash,Retail
+9788,16-03-2023,Amit,East,66104.22,3,Electronics,18221.83,22903.9,Returning,0.04,Credit Card,Online
+1983,08-02-2023,Neha,West,46502.16,8,Clothing,3986.58,6152.08,New,0.06,Bank Transfer,Retail
+9005,21-06-2023,Amit,East,1446.01,1,Food,1235.38,1585.59,New,0.09,Credit Card,Online
+1394,30-10-2023,Neha,East,15221.17,1,Electronics,10517.02,15372.67,New,0.01,Credit Card,Online
+3415,02-07-2023,Amit,North,133487.34,3,Electronics,30545.26,45971.4,New,0.03,Credit Card,Online
+9581,23-12-2023,Arjun,South,41499.96,1,Electronics,33183.32,50432.85,New,0.18,UPI,Retail
+1564,08-12-2023,Arjun,East,36496.73,7,Accessories,4258.09,6298.31,Returning,0.17,UPI,Retail
+5144,15-11-2023,David,West,41175.3,8,Clothing,3918.28,5435.83,Returning,0.05,Cash,Retail
+1841,30-12-2023,Riya,South,21331.55,8,Food,1865.15,2760.72,New,0.03,Credit Card,Online
+3202,18-08-2023,David,South,8027.54,8,Accessories,843.53,1118.53,Returning,0.1,UPI,Online
+6424,03-06-2023,David,East,7404.32,4,Food,1409.51,2038.82,Returning,0.09,Cash,Online
+3766,19-05-2023,Riya,South,908.21,2,Food,346.82,512.69,New,0.11,Cash,Retail
+7404,21-05-2023,David,South,334931.37,7,Electronics,33626.54,53233.93,Returning,0.1,Cash,Online
+2366,31-03-2023,Amit,South,16826.92,4,Clothing,3587.5,4959.06,New,0.15,Credit Card,Online
+1539,16-12-2023,Riya,North,5549.18,8,Accessories,580.84,765.73,New,0.09,Credit Card,Online
+9237,05-04-2023,David,South,21952.6,1,Electronics,18095.34,23824.94,New,0.08,Credit Card,Online
+5712,02-02-2023,Riya,East,10302.93,5,Food,1539.32,2230.88,New,0.08,Bank Transfer,Retail
+2301,23-11-2023,Riya,West,335001.35,8,Electronics,30192.41,47576.66,New,0.12,UPI,Online
+4890,23-02-2023,Amit,South,15891.97,3,Clothing,4471.37,5954.54,Returning,0.11,UPI,Retail
+4475,17-04-2023,Riya,East,5890.28,4,Clothing,1168.64,1711.07,New,0.14,Credit Card,Retail
+9889,18-04-2023,Neha,North,7804.16,7,Clothing,837.38,1276.58,New,0.13,Bank Transfer,Online
+7635,20-04-2023,Amit,North,105449.14,3,Electronics,28369.3,36616.18,New,0.04,Bank Transfer,Online
+6668,08-08-2023,Amit,East,23631.91,5,Clothing,4191.91,5538.31,Returning,0.15,Bank Transfer,Retail
+8064,27-10-2023,Amit,South,9529.61,2,Furniture,4247.22,5369.41,Returning,0.11,Bank Transfer,Online
+3559,26-06-2023,Arjun,East,14786.16,3,Accessories,4191.93,5983.57,New,0.18,Credit Card,Online
+2381,23-02-2023,Neha,East,313393.16,7,Electronics,30090.17,48300.82,New,0.07,UPI,Retail
+4114,20-06-2023,David,North,14611.64,5,Clothing,1875.09,2963.3,New,0.01,Credit Card,Retail
+7824,02-09-2023,Neha,North,182696.92,8,Furniture,17060.0,25630.42,Returning,0.11,Bank Transfer,Online
+8508,26-09-2023,Amit,South,5664.5,3,Food,1357.73,1928.45,New,0.02,Cash,Retail
+3065,28-09-2023,Amit,East,37950.17,7,Clothing,5223.87,6495.1,New,0.17,Cash,Online
+8109,17-09-2023,Arjun,West,2276.31,3,Food,504.47,801.45,New,0.05,Bank Transfer,Retail
+9148,13-01-2023,Riya,West,4968.07,4,Clothing,1050.52,1460.51,Returning,0.15,Cash,Retail
+4356,26-12-2023,Neha,West,4249.3,4,Food,715.25,1082.6,Returning,0.02,UPI,Retail
+6587,28-02-2023,Riya,North,104607.07,3,Electronics,25818.08,35552.0,New,0.02,UPI,Retail
+9146,22-02-2023,Riya,North,6330.36,5,Food,927.54,1389.05,New,0.09,Cash,Online
+2611,05-07-2023,David,South,16942.8,4,Clothing,3170.4,4475.07,Returning,0.05,UPI,Online
+2029,24-07-2023,Riya,West,23766.59,5,Clothing,3914.8,5168.57,Returning,0.08,Cash,Online
+2451,15-05-2023,Riya,East,21137.48,4,Clothing,4208.88,6205.01,New,0.15,Cash,Retail
+2002,15-08-2023,Riya,South,28799.54,6,Clothing,3383.8,4885.65,New,0.02,Cash,Retail
+2901,21-04-2023,Riya,North,87034.52,8,Electronics,7639.15,11733.94,New,0.07,Cash,Retail
+9233,30-06-2023,Riya,East,4998.7,4,Clothing,1071.94,1446.82,Returning,0.14,Credit Card,Online
+3676,20-02-2023,David,East,60859.05,5,Electronics,11901.82,14701.54,New,0.17,Bank Transfer,Online
+8486,03-09-2023,Amit,North,15758.93,7,Clothing,1924.54,2424.52,New,0.07,Credit Card,Retail
+1461,31-05-2023,Amit,South,16109.35,3,Accessories,5145.72,6360.25,Returning,0.16,Credit Card,Retail
+8922,06-05-2023,Riya,East,12993.47,8,Food,1416.51,1879.24,New,0.14,Cash,Online
+6189,17-03-2023,Riya,South,1389.26,3,Food,303.42,469.2,New,0.01,Credit Card,Online
+8950,22-04-2023,Arjun,North,49872.9,2,Electronics,23241.15,28514.82,New,0.13,Cash,Online
+5779,20-09-2023,Amit,West,38454.75,6,Accessories,5824.66,7205.91,Returning,0.11,Credit Card,Retail
+3282,26-11-2023,Riya,North,5096.2,1,Clothing,4390.63,5378.41,New,0.05,Cash,Online
+7957,11-03-2023,Amit,North,51507.99,3,Furniture,13146.68,18672.56,Returning,0.08,Bank Transfer,Online
+9837,22-01-2023,Neha,West,340628.87,7,Electronics,43461.83,54375.1,New,0.11,Cash,Online
+3255,01-11-2023,Amit,North,17274.23,4,Clothing,3704.86,4523.13,New,0.05,Bank Transfer,Retail
+6485,09-05-2023,David,North,3885.95,2,Food,1447.52,2018.04,New,0.04,UPI,Retail
+6675,23-10-2023,Arjun,East,13065.67,7,Clothing,1400.05,2046.66,Returning,0.09,Bank Transfer,Retail
+2697,12-09-2023,Riya,West,8643.06,3,Clothing,2300.33,3341.54,Returning,0.14,UPI,Retail
+8549,03-03-2023,Riya,West,1985.01,1,Clothing,1538.26,2412.6,Returning,0.18,Bank Transfer,Online
+9966,31-12-2023,David,West,131819.51,7,Furniture,17086.48,22566.27,New,0.17,Credit Card,Online
+9480,02-08-2023,Arjun,East,15511.7,5,Clothing,2799.07,3541.06,Returning,0.12,Cash,Retail
+1487,01-12-2023,Riya,South,2648.91,1,Clothing,1975.97,2830.91,Returning,0.06,Bank Transfer,Online
+8895,14-07-2023,David,West,4811.46,4,Accessories,907.16,1418.36,New,0.15,Bank Transfer,Retail
+3639,23-12-2023,Amit,North,3894.26,2,Food,1472.42,2336.34,New,0.17,UPI,Online
+5533,19-12-2023,Riya,North,51787.55,3,Furniture,13842.63,19690.32,New,0.12,Cash,Retail
+5208,27-10-2023,Arjun,South,87718.12,7,Furniture,10607.67,13283.98,Returning,0.06,Credit Card,Online
+9438,23-11-2023,Neha,South,52417.14,7,Accessories,5334.37,8439.43,New,0.11,Cash,Retail
+3877,24-07-2023,Neha,West,236734.01,5,Electronics,39507.85,51331.5,New,0.08,Credit Card,Online
+6364,22-10-2023,David,North,7706.26,6,Clothing,1207.75,1529.43,Returning,0.16,Cash,Online
+4289,10-03-2023,Arjun,West,111131.2,4,Furniture,22769.9,29121.13,New,0.05,Bank Transfer,Retail
+6677,30-05-2023,Arjun,South,38894.67,6,Accessories,4637.04,6628.36,New,0.02,Credit Card,Retail
+1870,18-10-2023,David,North,30747.2,8,Clothing,2861.66,4485.17,New,0.14,Cash,Retail
+8404,06-11-2023,Neha,North,173692.53,6,Furniture,22872.79,33538.9,Returning,0.14,Cash,Retail
+7156,20-12-2023,Arjun,South,13707.93,6,Food,1952.11,2593.22,New,0.12,UPI,Retail
+4056,21-11-2023,Amit,North,107600.51,5,Furniture,16456.53,22067.76,New,0.02,UPI,Retail
+5319,11-01-2023,David,South,10056.0,2,Accessories,3229.53,5066.63,Returning,0.01,Cash,Retail
+9213,06-04-2023,Amit,North,6376.98,6,Accessories,871.04,1077.38,Returning,0.01,UPI,Online
+4286,22-12-2023,Riya,East,312.86,1,Food,294.2,364.18,New,0.14,Cash,Retail
+9834,19-05-2023,David,East,14784.37,2,Furniture,6085.61,8461.62,Returning,0.13,Cash,Retail
+1622,24-12-2023,David,South,11062.79,2,Clothing,4417.47,5614.35,Returning,0.01,Credit Card,Online
+5459,22-04-2023,Riya,South,4067.51,2,Food,1623.9,2270.25,New,0.1,UPI,Retail
+9193,16-07-2023,Arjun,North,2005.5,2,Food,883.15,1143.48,New,0.12,Bank Transfer,Retail
+2116,06-09-2023,David,East,3524.82,1,Clothing,2431.51,3868.91,Returning,0.09,Cash,Retail
+1570,15-02-2023,Riya,South,141881.22,6,Furniture,20456.97,26929.69,Returning,0.12,Credit Card,Retail
+7746,27-05-2023,Riya,North,306431.6,6,Electronics,40596.38,51366.88,New,0.01,Cash,Retail
+4893,02-08-2023,Neha,West,27198.26,3,Electronics,5777.55,9179.35,Returning,0.01,Cash,Retail
+7169,14-07-2023,Arjun,East,10520.71,3,Accessories,2326.06,3599.33,New,0.03,UPI,Retail
+7885,07-06-2023,Arjun,East,15846.2,3,Accessories,4917.34,6141.0,Returning,0.14,Bank Transfer,Online
+1213,08-12-2023,Neha,South,158404.56,7,Electronics,18375.11,22873.07,Returning,0.01,Credit Card,Online
+3103,22-12-2023,David,North,229181.62,4,Electronics,40485.73,58561.11,Returning,0.02,Bank Transfer,Retail
+6328,04-02-2023,Riya,South,11757.01,6,Food,1403.66,2107.82,Returning,0.07,UPI,Retail
+1695,24-04-2023,Arjun,West,988.05,1,Clothing,930.61,1137.5,Returning,0.13,Bank Transfer,Retail
+7759,12-05-2023,Amit,West,5676.98,1,Clothing,4596.32,5899.07,Returning,0.04,UPI,Online
+6958,05-06-2023,Arjun,East,4655.84,2,Food,1689.51,2444.94,New,0.05,UPI,Retail
+4398,11-02-2023,Amit,West,637.41,2,Food,291.05,368.94,New,0.14,UPI,Retail
+5785,29-10-2023,Amit,East,5251.99,4,Food,1113.58,1424.41,New,0.08,Credit Card,Online
+8140,17-06-2023,Neha,East,6937.66,3,Food,1889.19,2578.22,Returning,0.1,Credit Card,Online
+2066,06-03-2023,Neha,North,29886.58,8,Clothing,2600.02,3934.99,New,0.05,Cash,Online
+1540,06-11-2023,Arjun,North,24798.53,4,Clothing,4302.08,6922.68,New,0.1,Cash,Retail
+1356,12-10-2023,Arjun,East,34087.16,5,Accessories,5017.03,6864.47,New,0.01,Bank Transfer,Retail
+9974,24-12-2023,Amit,South,125545.62,6,Furniture,16159.91,21771.64,New,0.04,Credit Card,Online
+8200,08-06-2023,Neha,North,34365.17,7,Accessories,4135.92,5541.27,Returning,0.11,UPI,Online
+7459,13-04-2023,Neha,South,9072.31,6,Food,1253.46,1610.26,Returning,0.06,Cash,Online
+6861,10-07-2023,Riya,West,57212.15,7,Accessories,5464.91,8752.31,New,0.07,Bank Transfer,Online
+4033,22-12-2023,Arjun,East,28727.81,6,Clothing,3398.14,4789.02,New,0.0,UPI,Retail
+2997,01-10-2023,David,East,2096.99,1,Clothing,1832.34,2250.49,Returning,0.07,Bank Transfer,Retail
+5253,01-04-2023,Riya,North,9722.95,2,Clothing,3140.7,4917.8,New,0.01,Cash,Online
+9776,30-05-2023,Arjun,North,29157.1,3,Electronics,8576.36,10807.95,New,0.1,Cash,Online
+9632,22-11-2023,Riya,North,5388.21,3,Accessories,1403.14,2062.63,New,0.13,Cash,Online
+9967,12-06-2023,Riya,North,8407.81,4,Clothing,1576.95,2198.09,New,0.04,UPI,Online
+2602,19-04-2023,Riya,East,27961.06,6,Accessories,4013.67,4917.49,Returning,0.05,Cash,Retail
+2377,03-11-2023,Neha,South,4001.25,2,Food,1592.49,2180.91,Returning,0.08,Bank Transfer,Online
+3076,17-07-2023,David,West,126918.85,5,Furniture,24565.27,30691.61,Returning,0.17,Cash,Retail
+4617,05-03-2023,Riya,West,28670.97,5,Clothing,4037.09,5995.09,Returning,0.04,Credit Card,Retail
+8138,07-02-2023,Neha,West,1891.9,3,Food,498.64,765.19,New,0.18,Credit Card,Online
+3130,15-10-2023,Riya,South,8515.26,8,Food,822.96,1137.38,New,0.06,Cash,Online
+7208,14-02-2023,Arjun,East,15450.98,1,Electronics,13147.12,16869.14,Returning,0.08,Credit Card,Online
+2077,28-04-2023,Amit,West,53296.9,2,Furniture,19918.39,29038.42,New,0.08,Cash,Online
+5296,04-03-2023,Riya,East,3967.21,2,Clothing,1490.59,2395.31,New,0.17,Cash,Online
+7458,20-11-2023,Riya,South,21669.9,6,Accessories,2364.21,3747.41,Returning,0.04,Credit Card,Online
+6191,21-07-2023,David,North,43432.73,1,Electronics,35112.33,50537.76,New,0.14,Credit Card,Online
+3456,09-12-2023,Arjun,North,18735.61,1,Furniture,13673.11,20298.94,New,0.08,Cash,Online
+9173,15-01-2023,Neha,South,1464.25,1,Food,963.97,1524.0,Returning,0.04,UPI,Online
+4754,13-03-2023,David,West,2366.26,1,Food,1738.16,2712.17,New,0.13,Cash,Online
+7478,01-05-2023,Arjun,West,5083.19,3,Clothing,1301.78,1707.91,Returning,0.01,Bank Transfer,Retail
+1965,29-01-2023,Arjun,East,213779.77,7,Electronics,24037.94,33323.34,New,0.08,Credit Card,Retail
+4021,09-06-2023,Amit,North,7023.37,4,Food,1383.77,2081.62,New,0.16,Credit Card,Retail
+8553,31-07-2023,David,East,17851.67,5,Accessories,2970.95,3764.26,New,0.05,Bank Transfer,Online
+8669,08-11-2023,Riya,West,26358.07,6,Clothing,3276.35,4924.96,Returning,0.11,Cash,Online
+6681,22-02-2023,Amit,West,133761.19,6,Furniture,16303.59,23661.74,New,0.06,Bank Transfer,Retail
+9460,13-02-2023,Riya,East,164478.56,5,Electronics,26262.47,33827.88,New,0.03,UPI,Online
+3900,20-07-2023,Arjun,North,51290.63,8,Accessories,4276.94,6531.35,New,0.02,Bank Transfer,Online
+1636,16-09-2023,Riya,West,23644.99,8,Clothing,2522.75,3118.12,New,0.05,Bank Transfer,Online
+2457,18-02-2023,David,East,4432.77,1,Accessories,3447.43,5352.28,New,0.17,Bank Transfer,Online
+3618,09-12-2023,Amit,South,146817.78,8,Electronics,15558.77,19179.54,Returning,0.04,Bank Transfer,Retail
+5939,27-02-2023,David,North,16468.22,3,Furniture,3984.67,5721.84,New,0.04,Cash,Online
+6518,24-09-2023,Neha,North,202015.91,8,Electronics,21159.82,27277.11,Returning,0.07,UPI,Online
+5283,24-01-2023,Neha,West,28299.97,6,Clothing,4167.52,5344.81,Returning,0.12,Credit Card,Online
+9060,15-09-2023,Amit,South,911.81,5,Food,136.17,207.98,New,0.12,UPI,Retail
+7847,05-01-2023,Arjun,West,92151.41,8,Electronics,8388.52,12709.66,Returning,0.09,UPI,Retail
+4435,13-12-2023,Amit,South,142444.58,5,Electronics,23091.01,30377.34,New,0.06,Bank Transfer,Retail
+9060,14-05-2023,Neha,South,2040.65,1,Clothing,1632.89,2405.93,Returning,0.15,UPI,Online
+3019,11-03-2023,Neha,West,7513.2,8,Food,716.73,986.37,Returning,0.05,Bank Transfer,Online
+4450,24-09-2023,Arjun,East,8106.36,3,Food,2227.72,2745.99,Returning,0.02,Cash,Retail
+7529,20-08-2023,Neha,West,70323.58,2,Electronics,25453.99,38640.84,Returning,0.09,Cash,Retail
+6139,08-03-2023,Riya,East,5970.26,1,Accessories,4759.05,6270.18,New,0.05,UPI,Online
+1609,06-06-2023,Neha,West,7419.04,5,Accessories,1096.93,1489.96,New,0.0,Cash,Retail
+2779,07-04-2023,Neha,South,26781.8,8,Clothing,2513.49,3397.88,Returning,0.01,UPI,Retail
+3859,15-01-2023,David,South,51217.46,8,Clothing,5071.48,6432.52,Returning,0.0,Cash,Online
+8863,31-07-2023,Amit,North,25158.95,5,Accessories,4666.9,6037.52,Returning,0.17,Bank Transfer,Retail
+7188,16-04-2023,Arjun,West,4675.72,3,Food,1053.45,1635.47,New,0.05,Bank Transfer,Online
+3879,03-06-2023,Neha,North,16663.3,1,Electronics,13311.47,19387.09,New,0.14,Credit Card,Retail
+1655,14-05-2023,Neha,East,45654.38,3,Furniture,11387.44,17158.48,New,0.11,UPI,Online
+2451,17-04-2023,David,North,4566.31,1,Clothing,4388.44,5488.54,New,0.17,Bank Transfer,Online
+2363,16-01-2023,David,North,20613.13,7,Clothing,2230.64,3480.2,New,0.15,Credit Card,Retail
+8374,25-09-2023,Neha,South,4737.06,2,Food,1922.26,2402.32,New,0.01,Bank Transfer,Retail
+8682,20-04-2023,David,West,213059.29,4,Electronics,39823.48,56876.95,Returning,0.06,UPI,Retail
+1776,26-09-2023,Riya,South,25088.55,7,Clothing,2896.83,3740.07,New,0.04,Credit Card,Online
+9985,24-02-2023,Amit,West,23617.02,4,Accessories,4950.83,7027.62,Returning,0.16,Bank Transfer,Retail
+1505,31-08-2023,Neha,East,34468.62,1,Electronics,26292.08,39720.64,Returning,0.13,Credit Card,Online
+9428,29-10-2023,Neha,West,6745.74,2,Accessories,2393.51,3510.59,New,0.04,Credit Card,Retail
+3109,23-04-2023,Riya,North,2399.35,7,Food,254.58,346.88,New,0.01,UPI,Online
+6026,29-06-2023,Arjun,South,89403.36,2,Electronics,38138.18,51996.61,Returning,0.14,Bank Transfer,Online
+9567,08-08-2023,Amit,North,99448.93,3,Furniture,21713.29,33413.64,Returning,0.01,Cash,Retail
+1159,15-07-2023,Arjun,West,91656.45,3,Furniture,24901.8,33319.21,Returning,0.08,Bank Transfer,Retail
+2141,14-05-2023,Arjun,North,101470.53,7,Electronics,12264.33,17436.47,Returning,0.17,UPI,Retail
+1081,16-05-2023,Riya,North,38486.79,6,Accessories,4842.67,6812.77,New,0.06,UPI,Online
+9798,20-11-2023,Arjun,South,144959.93,5,Electronics,23187.13,30496.39,New,0.05,Credit Card,Online
+8464,25-03-2023,Riya,North,338.77,1,Food,272.13,392.08,New,0.14,UPI,Retail
+7762,03-10-2023,Riya,North,43336.1,7,Accessories,5140.3,6900.67,Returning,0.1,Cash,Retail
+7624,13-01-2023,Arjun,South,63327.1,2,Furniture,25372.75,36405.08,New,0.13,Bank Transfer,Retail
+3610,07-01-2023,Arjun,South,5504.41,5,Clothing,931.28,1285.23,Returning,0.14,Cash,Retail
+3372,04-08-2023,Riya,West,10274.51,3,Accessories,2829.82,4104.39,Returning,0.17,Cash,Retail
+9690,11-05-2023,Riya,South,5640.02,5,Accessories,890.58,1245.32,Returning,0.09,Credit Card,Retail
+2591,09-05-2023,Arjun,East,2121.78,3,Accessories,515.88,763.57,Returning,0.07,Credit Card,Online
+6321,26-04-2023,Neha,East,152183.04,8,Furniture,12770.05,19741.67,Returning,0.04,Cash,Retail
+6871,15-08-2023,Amit,West,37108.47,3,Furniture,9863.84,14909.4,New,0.17,Bank Transfer,Retail
+4934,26-06-2023,Riya,North,26665.94,7,Accessories,2604.23,3999.44,Returning,0.05,Credit Card,Online
+2759,11-06-2023,David,East,3990.44,2,Accessories,1280.01,2035.66,New,0.02,Bank Transfer,Retail
+3116,07-08-2023,Arjun,East,98770.51,2,Electronics,46164.76,58723.56,Returning,0.16,Cash,Retail
+8694,27-10-2023,Amit,East,6225.1,7,Clothing,657.57,1053.15,New,0.16,Credit Card,Retail
+1780,06-03-2023,Neha,West,2096.61,8,Food,198.79,280.2,New,0.06,Cash,Online
+4327,30-08-2023,Amit,South,167.97,1,Food,136.08,171.68,Returning,0.02,Cash,Retail
+3507,23-11-2023,Riya,West,1248.16,2,Accessories,574.99,757.83,New,0.18,Cash,Retail
+1493,07-06-2023,Riya,West,21531.17,8,Clothing,2360.07,2947.18,New,0.09,Cash,Online
+8771,25-03-2023,David,North,7975.25,3,Food,1881.36,2933.26,New,0.09,Bank Transfer,Online
+4661,21-05-2023,David,North,84489.53,5,Electronics,14643.61,18919.39,Returning,0.11,Credit Card,Online
+8881,19-11-2023,Neha,East,17743.59,4,Accessories,3777.94,5020.05,New,0.12,Cash,Retail
+6458,26-03-2023,David,East,246178.94,8,Furniture,23583.81,34325.46,Returning,0.1,UPI,Online
+2653,22-12-2023,Riya,South,2138.57,2,Food,928.57,1299.32,New,0.18,Bank Transfer,Retail
+9132,07-03-2023,Riya,North,6370.29,2,Clothing,2168.97,3250.27,New,0.02,Cash,Online
+2658,10-03-2023,David,South,100300.31,6,Furniture,12975.24,19909.66,New,0.16,Credit Card,Online
+3592,16-02-2023,Amit,West,933.06,1,Food,828.79,1113.83,New,0.16,Bank Transfer,Retail
+9536,15-10-2023,David,East,7737.36,7,Accessories,867.5,1222.95,Returning,0.1,Cash,Online
+7799,09-06-2023,Riya,West,5054.4,7,Food,525.02,823.27,Returning,0.12,UPI,Online
+5557,17-07-2023,David,North,7515.46,8,Clothing,793.63,1093.7,Returning,0.14,Cash,Retail
+6656,21-07-2023,Neha,East,17273.72,8,Clothing,1899.42,2341.55,Returning,0.08,Bank Transfer,Retail
+2714,16-10-2023,Arjun,South,9550.59,4,Food,2292.09,2825.73,New,0.16,Credit Card,Online
+1833,29-12-2023,Amit,South,38052.57,1,Electronics,30270.27,42576.36,New,0.11,Cash,Retail
+8515,27-05-2023,David,East,752.62,1,Clothing,533.83,857.09,New,0.12,Credit Card,Online
+9816,19-12-2023,Arjun,West,6202.78,7,Food,793.21,1033.64,New,0.14,UPI,Retail
+8430,19-08-2023,Arjun,South,20766.29,8,Food,2146.13,2875.95,Returning,0.1,UPI,Online
+9284,17-08-2023,Riya,North,11727.74,4,Clothing,2276.85,2994.28,New,0.02,Bank Transfer,Retail
+9201,20-06-2023,Arjun,East,74324.89,2,Furniture,24573.3,37313.24,New,0.0,Cash,Retail
+3686,12-05-2023,Arjun,North,131559.1,8,Furniture,12516.62,17062.22,Returning,0.04,Cash,Online
+5301,03-10-2023,Neha,West,9142.19,6,Accessories,1447.4,1832.78,New,0.17,Cash,Retail
+8651,12-01-2023,Riya,South,9705.42,1,Furniture,8108.58,11077.51,Returning,0.12,Cash,Retail
+7809,27-10-2023,Riya,East,243.21,1,Food,197.5,270.07,Returning,0.1,UPI,Retail
+5085,26-12-2023,Riya,North,24662.06,7,Clothing,3183.79,4089.17,Returning,0.14,UPI,Retail
+1211,30-10-2023,Neha,South,28519.09,5,Clothing,4657.35,6189.03,New,0.08,Credit Card,Retail
+5018,09-12-2023,Riya,South,990.96,1,Food,722.57,996.84,Returning,0.01,UPI,Online
+4944,24-05-2023,Arjun,South,7970.23,2,Accessories,3172.09,4491.71,New,0.11,UPI,Online
+7278,25-02-2023,Amit,East,40946.21,7,Accessories,4708.79,6301.66,Returning,0.07,Bank Transfer,Online
+2444,01-07-2023,Riya,East,151662.88,6,Electronics,20704.5,28040.2,Returning,0.1,Bank Transfer,Retail
+9174,25-01-2023,Amit,East,105731.01,6,Furniture,13473.51,21041.49,New,0.16,Credit Card,Online
+7885,03-07-2023,David,South,14956.01,2,Furniture,6327.21,7882.3,Returning,0.05,Cash,Online
+4018,30-11-2023,Neha,West,41767.49,3,Electronics,10530.55,14437.16,New,0.04,Cash,Retail
+6960,26-11-2023,Riya,South,22521.03,1,Furniture,21652.27,26945.78,New,0.16,Cash,Retail
+1649,02-12-2023,Amit,North,2008.75,4,Food,420.04,611.67,New,0.18,UPI,Online
+9593,29-07-2023,Amit,South,13188.06,4,Accessories,2391.57,3724.97,Returning,0.11,UPI,Retail
+1471,13-10-2023,Arjun,East,172017.03,5,Electronics,28024.91,35200.22,Returning,0.02,UPI,Online
+2086,10-06-2023,Amit,South,1971.19,1,Food,1489.67,2321.32,Returning,0.15,Credit Card,Online
+6125,04-03-2023,David,West,5948.14,3,Food,1609.66,1986.78,New,0.0,Bank Transfer,Retail
+6627,07-10-2023,Riya,East,25363.99,8,Accessories,2503.09,3635.71,New,0.13,Bank Transfer,Online
+6265,22-11-2023,Arjun,South,54835.5,7,Accessories,5988.81,8692.51,New,0.1,Cash,Online
+4219,22-04-2023,Neha,South,70819.44,3,Furniture,17528.64,27190.45,New,0.13,UPI,Online
+1236,03-10-2023,David,South,1502.15,1,Food,1092.12,1507.99,Returning,0.0,Cash,Online
+4597,22-03-2023,Riya,East,4817.14,1,Accessories,4028.69,5476.02,New,0.12,Cash,Retail
+8454,21-08-2023,David,South,308.85,1,Food,212.66,337.89,New,0.09,UPI,Retail
+6878,16-09-2023,Riya,South,15737.49,5,Accessories,2634.27,3643.99,New,0.14,Credit Card,Retail
+3992,05-02-2023,Riya,West,139910.25,4,Furniture,23776.58,35593.93,New,0.02,UPI,Retail
+5940,29-07-2023,David,South,5204.7,2,Food,1864.8,2669.26,New,0.03,Credit Card,Online
+3394,06-10-2023,Riya,North,8174.35,5,Clothing,1287.41,1913.79,Returning,0.15,Bank Transfer,Retail
+2677,18-11-2023,Amit,West,1688.19,4,Food,402.39,497.49,Returning,0.15,Bank Transfer,Retail
+9408,03-09-2023,Arjun,West,42956.49,6,Accessories,6101.26,8695.35,Returning,0.18,Bank Transfer,Retail
+4618,11-04-2023,Arjun,East,18327.58,6,Accessories,2246.09,3205.0,New,0.05,Cash,Online
+1883,30-01-2023,Arjun,South,23027.34,7,Accessories,2625.09,3400.68,Returning,0.03,Credit Card,Retail
+9274,19-02-2023,Neha,West,273968.71,6,Electronics,37238.79,49079.27,New,0.07,Cash,Online
+6487,13-02-2023,Arjun,South,19726.23,1,Furniture,16972.52,23446.06,New,0.16,Cash,Retail
+7490,07-11-2023,David,North,8149.52,5,Food,1223.6,1669.54,New,0.02,Credit Card,Online
+3959,04-08-2023,Amit,North,10404.98,6,Food,1340.97,2062.93,Returning,0.16,Credit Card,Online
+4780,29-06-2023,David,West,13424.41,1,Electronics,10042.44,13525.53,New,0.01,Bank Transfer,Retail
+6684,19-12-2023,Arjun,North,105587.94,4,Electronics,17818.06,26750.0,Returning,0.01,UPI,Retail
+7901,20-06-2023,Riya,North,157265.33,6,Furniture,22400.07,28985.97,New,0.1,UPI,Retail
+9720,14-06-2023,Arjun,South,142565.81,5,Furniture,19764.05,28871.99,Returning,0.01,Credit Card,Online
+8729,29-01-2023,David,West,37224.53,2,Furniture,15093.02,21062.0,Returning,0.12,Bank Transfer,Retail
+1233,13-06-2023,Riya,North,2845.39,1,Accessories,2208.53,2917.95,New,0.02,UPI,Online
+3513,02-02-2023,David,South,3565.78,4,Food,686.82,902.7,New,0.01,UPI,Retail
+6123,01-09-2023,David,North,6183.33,3,Food,1597.27,2350.24,Returning,0.12,UPI,Retail
+5950,20-08-2023,Riya,East,371799.91,8,Electronics,33034.91,52229.9,Returning,0.11,UPI,Retail
+2153,16-11-2023,Arjun,South,99292.29,7,Furniture,12186.08,15182.43,New,0.07,Credit Card,Retail
+3735,10-05-2023,Arjun,East,89620.04,7,Electronics,10607.71,14389.39,Returning,0.11,Bank Transfer,Online
+7937,10-05-2023,Amit,West,7778.09,2,Clothing,3172.59,4263.02,Returning,0.09,Cash,Retail
+5751,02-08-2023,Amit,East,16790.26,2,Accessories,5543.4,8520.87,New,0.01,Credit Card,Online
+9393,18-10-2023,Amit,North,35898.75,1,Electronics,28439.5,43109.29,New,0.17,Credit Card,Retail
+5671,16-01-2023,Amit,East,14993.17,2,Furniture,6581.69,8594.31,New,0.13,Bank Transfer,Retail
+3810,31-08-2023,David,East,195175.18,6,Furniture,23746.52,34943.22,Returning,0.07,Cash,Online
+8925,22-06-2023,Neha,North,24178.64,3,Furniture,6504.11,9199.61,New,0.12,Bank Transfer,Retail
+4742,30-08-2023,David,South,76896.54,5,Furniture,11635.21,16343.3,New,0.06,Credit Card,Retail
+9597,13-07-2023,Arjun,West,141809.43,8,Electronics,11621.68,17997.59,New,0.02,Credit Card,Retail
+1910,30-05-2023,Amit,East,245657.13,6,Electronics,30908.05,49376.8,Returning,0.17,Cash,Online
+5838,05-11-2023,Neha,West,51270.86,2,Furniture,21160.32,29126.4,New,0.12,UPI,Retail
+2362,03-04-2023,David,South,1227.61,1,Food,821.17,1242.49,Returning,0.01,Credit Card,Online
+7394,15-06-2023,Neha,North,7478.19,5,Clothing,1319.42,1651.5,New,0.09,Bank Transfer,Retail
+7004,11-10-2023,David,North,62756.03,8,Accessories,5458.35,7940.6,Returning,0.01,UPI,Retail
+5787,01-01-2023,David,West,119672.57,5,Furniture,18490.76,26460.78,New,0.1,Cash,Retail
+7064,01-11-2023,David,East,7651.57,3,Food,1730.7,2600.05,New,0.02,Bank Transfer,Online
+7228,24-10-2023,David,North,17128.27,3,Clothing,4241.17,5890.79,New,0.03,UPI,Online
+9595,22-03-2023,Neha,East,199150.93,7,Furniture,21313.36,33570.31,Returning,0.15,UPI,Retail
+4882,04-10-2023,Amit,North,3625.49,3,Food,917.72,1260.89,New,0.04,Bank Transfer,Online
+3415,27-01-2023,Neha,East,6340.9,1,Furniture,5190.96,6641.51,New,0.05,Bank Transfer,Online
+6610,11-05-2023,Amit,West,16878.81,2,Electronics,5486.07,8678.99,New,0.03,Cash,Online
+5602,22-12-2023,Riya,North,8640.05,6,Clothing,1180.36,1597.99,Returning,0.1,UPI,Online
+3549,15-07-2023,Riya,West,142940.94,3,Electronics,32416.14,49230.47,Returning,0.03,Cash,Online
+9255,09-01-2023,Riya,North,102179.05,3,Electronics,28127.52,40189.85,New,0.15,UPI,Online
+2347,11-12-2023,Riya,East,12258.68,8,Food,1306.22,1773.94,Returning,0.14,UPI,Online
+1083,02-03-2023,Amit,East,26262.66,5,Clothing,3534.77,5308.05,New,0.01,Credit Card,Online
+1570,22-04-2023,David,North,23104.16,5,Clothing,3371.34,4944.11,Returning,0.07,Cash,Online
+6145,09-07-2023,Riya,East,379142.95,8,Electronics,40888.1,55641.68,Returning,0.15,Credit Card,Online
+2320,17-10-2023,David,East,198636.32,7,Furniture,23046.11,29932.48,New,0.05,Credit Card,Retail
+6779,06-05-2023,David,West,16371.31,7,Clothing,2117.05,2673.78,Returning,0.13,Bank Transfer,Online
+1431,16-10-2023,Riya,South,203518.22,7,Furniture,24864.6,32045.97,New,0.09,Credit Card,Retail
+4454,23-05-2023,Amit,South,223986.14,6,Electronics,31587.45,39590.9,Returning,0.06,UPI,Retail
+8903,26-07-2023,Neha,East,131092.94,3,Electronics,34105.89,51162.98,Returning,0.15,UPI,Online
+4682,19-08-2023,Neha,West,20342.94,8,Food,1773.28,2755.29,New,0.08,Bank Transfer,Retail
+9632,26-02-2023,Riya,West,4518.29,2,Accessories,1607.01,2516.91,New,0.1,Bank Transfer,Retail
+3095,13-11-2023,Amit,North,2179.41,1,Clothing,1805.86,2297.45,New,0.05,Cash,Online
+4243,03-09-2023,Amit,North,194064.15,5,Furniture,31888.09,39485.59,Returning,0.02,Cash,Retail
+1723,13-09-2023,Amit,West,19395.93,4,Clothing,4416.14,5793.47,New,0.16,Bank Transfer,Retail
+7602,31-08-2023,Arjun,North,10514.87,6,Clothing,1495.39,1881.37,Returning,0.07,Bank Transfer,Online
+7038,02-04-2023,Riya,West,9980.54,1,Furniture,8909.58,11918.01,New,0.16,UPI,Retail
+6667,06-10-2023,David,South,16811.59,2,Electronics,6679.88,9697.61,New,0.13,Bank Transfer,Retail
+2032,27-04-2023,Amit,East,2597.85,2,Accessories,1046.01,1330.18,Returning,0.02,Cash,Online
+4104,12-09-2023,David,West,8162.18,7,Clothing,981.73,1236.27,New,0.06,Credit Card,Online
+7183,21-02-2023,Amit,South,441.87,1,Food,361.27,448.37,New,0.01,UPI,Retail
+3549,11-09-2023,Riya,East,51841.85,2,Furniture,23453.2,30516.06,Returning,0.15,Credit Card,Online
+2718,24-11-2023,Neha,South,21317.13,3,Furniture,5017.43,7604.95,New,0.07,Credit Card,Online
+3236,11-11-2023,David,North,7059.69,4,Accessories,1546.59,1926.43,New,0.08,Cash,Retail
+7926,16-09-2023,Neha,South,131078.21,4,Furniture,24912.13,35768.42,New,0.08,Bank Transfer,Online
+4859,08-01-2023,Neha,South,7703.26,1,Accessories,6419.02,8351.16,New,0.08,UPI,Retail
+7122,28-04-2023,Riya,North,49404.37,6,Accessories,6060.44,8407.78,Returning,0.02,Credit Card,Retail
+2527,27-12-2023,Riya,South,247174.65,8,Furniture,26085.98,32002.58,New,0.03,Cash,Retail
+2576,19-07-2023,Arjun,East,22733.0,5,Accessories,3784.55,5417.2,Returning,0.16,Bank Transfer,Retail
+2609,15-08-2023,Neha,East,76903.3,5,Furniture,13230.49,18231.63,Returning,0.16,Bank Transfer,Retail
+3583,25-06-2023,David,East,3460.8,5,Food,438.7,693.31,Returning,0.0,Bank Transfer,Online
+2521,07-02-2023,Neha,West,29106.68,1,Furniture,20630.77,32335.9,New,0.1,Credit Card,Retail
+8481,04-04-2023,Neha,North,15637.02,8,Clothing,1522.91,2344.18,New,0.17,Cash,Retail
+4747,26-04-2023,David,West,15525.93,3,Clothing,4068.98,6305.59,Returning,0.18,Credit Card,Retail
+9279,30-12-2023,Riya,West,28553.62,5,Clothing,3868.7,6096.03,Returning,0.06,Cash,Online
+3319,08-03-2023,Neha,West,5382.72,2,Food,2185.31,2977.17,Returning,0.1,Cash,Online
+5994,13-11-2023,Amit,South,7395.15,6,Food,1030.23,1300.93,Returning,0.05,Credit Card,Online
+2792,30-07-2023,Riya,South,5723.9,8,Clothing,677.54,850.98,Returning,0.16,Bank Transfer,Online
+2861,01-09-2023,Riya,West,14740.92,5,Accessories,1928.88,3000.99,Returning,0.02,UPI,Retail
+9175,09-04-2023,Arjun,West,222296.07,6,Electronics,24903.2,39950.52,Returning,0.07,Cash,Online
+5694,17-05-2023,Amit,East,11896.13,8,Food,1066.64,1605.29,Returning,0.07,Bank Transfer,Online
+6498,17-09-2023,Riya,North,30352.8,7,Accessories,3652.73,5068.5,New,0.14,UPI,Online
+4975,08-10-2023,Riya,North,35540.9,8,Accessories,2986.15,4711.42,Returning,0.06,Cash,Online
+5265,12-06-2023,Riya,West,4481.56,2,Food,1779.59,2518.74,Returning,0.11,Cash,Retail
+9790,07-11-2023,Arjun,South,17814.75,6,Accessories,2130.73,3126.02,New,0.05,Cash,Online
+9244,10-08-2023,David,East,8267.39,5,Accessories,1287.7,1892.36,Returning,0.13,Cash,Retail
+3056,01-03-2023,David,West,5964.18,1,Clothing,4191.21,6493.86,New,0.08,UPI,Retail
+7932,09-01-2023,David,West,37225.04,7,Clothing,4276.75,5536.63,Returning,0.04,Cash,Retail
+3367,05-01-2023,Riya,West,10679.58,5,Clothing,1586.19,2154.47,New,0.01,Credit Card,Online
+5919,17-10-2023,David,South,15627.39,6,Clothing,2133.59,3122.7,Returning,0.17,Credit Card,Online
+5128,24-05-2023,Neha,South,14035.47,8,Food,1330.56,2135.07,New,0.18,UPI,Online
+4737,22-12-2023,David,South,2389.16,1,Food,2081.32,2778.06,Returning,0.14,Credit Card,Retail
+3252,07-01-2023,Neha,West,5435.69,5,Food,990.44,1240.6,New,0.12,Credit Card,Retail
+7473,09-04-2023,Arjun,North,63401.42,3,Furniture,15068.0,22110.22,Returning,0.04,Credit Card,Retail
+5313,22-08-2023,Neha,East,102279.39,8,Electronics,10683.6,14530.95,Returning,0.12,Cash,Online
+3022,01-04-2023,David,South,41222.82,6,Accessories,5756.47,7046.46,Returning,0.02,Credit Card,Retail
+3640,20-12-2023,Neha,North,7061.65,8,Clothing,710.9,1070.51,Returning,0.18,UPI,Retail
+5817,03-03-2023,Arjun,West,47526.01,4,Electronics,8718.37,13381.16,Returning,0.11,Cash,Online
+2561,10-06-2023,David,South,16807.46,4,Clothing,3052.53,4306.29,New,0.02,Bank Transfer,Retail
+4629,10-10-2023,Neha,North,31904.06,4,Accessories,5457.63,8565.48,Returning,0.07,Bank Transfer,Online
+5313,28-08-2023,Neha,North,461.13,3,Food,103.44,153.98,New,0.0,Cash,Retail
+8170,30-09-2023,Arjun,East,17380.75,4,Clothing,3048.94,4693.54,Returning,0.07,UPI,Online
+1206,05-10-2023,David,West,25594.17,6,Clothing,2782.74,4482.24,New,0.05,UPI,Online
+8885,29-03-2023,Arjun,North,6581.96,3,Food,1537.77,2431.11,New,0.1,Bank Transfer,Online
+5990,05-11-2023,David,East,77514.15,5,Furniture,13946.16,17127.13,New,0.09,UPI,Online
+3148,03-09-2023,David,West,29642.83,6,Clothing,3705.45,5250.41,New,0.06,Cash,Retail
+4720,03-12-2023,Neha,East,41441.17,2,Electronics,17395.19,21538.08,New,0.04,Cash,Online
+6144,07-08-2023,Arjun,South,56522.43,2,Electronics,23260.11,33138.25,Returning,0.15,Credit Card,Online
+1834,14-06-2023,Arjun,East,21473.14,2,Electronics,9072.14,11308.5,Returning,0.05,Bank Transfer,Online
+8362,24-02-2023,Neha,West,224011.47,8,Electronics,19809.16,29628.6,New,0.05,Cash,Online
+6621,03-08-2023,Neha,North,8216.66,2,Clothing,2845.89,4284.62,Returning,0.04,UPI,Retail
+7007,03-03-2023,Arjun,East,10177.83,7,Accessories,1100.49,1573.94,Returning,0.08,Cash,Online
+1040,05-03-2023,Amit,West,35924.4,7,Accessories,4510.14,5502.31,New,0.07,Bank Transfer,Retail
+2411,09-11-2023,Arjun,South,92850.02,4,Electronics,18992.18,26855.97,Returning,0.14,Bank Transfer,Retail
+9404,01-10-2023,Riya,North,842.75,1,Accessories,576.91,851.75,Returning,0.01,UPI,Retail
+6780,29-04-2023,Neha,North,14246.18,7,Food,1724.58,2111.62,New,0.04,Bank Transfer,Retail
+4093,17-01-2023,Arjun,West,11004.2,5,Food,1739.04,2407.73,New,0.09,UPI,Retail
+6499,24-03-2023,Amit,South,17771.11,5,Accessories,2850.3,4156.67,Returning,0.14,Cash,Retail
+3381,29-05-2023,Amit,North,8540.1,1,Furniture,5990.13,8958.72,Returning,0.05,Bank Transfer,Online
+1362,11-10-2023,David,East,131826.11,5,Furniture,20307.07,31946.27,New,0.17,UPI,Retail
+2399,15-04-2023,Amit,South,15704.6,2,Accessories,6848.31,8456.33,New,0.07,Bank Transfer,Retail
+1802,31-08-2023,David,East,4666.21,3,Food,1346.26,1677.71,Returning,0.07,UPI,Retail
+5857,19-11-2023,Amit,West,11157.94,2,Accessories,4284.88,6546.68,New,0.15,Cash,Online
+4589,26-01-2023,Arjun,East,196362.49,8,Furniture,22636.81,27858.29,New,0.12,UPI,Retail
+6856,23-07-2023,Amit,South,195279.64,7,Furniture,20320.05,29277.4,Returning,0.05,Bank Transfer,Online
+5804,14-11-2023,Neha,North,18209.23,4,Clothing,3478.39,4690.26,Returning,0.03,Cash,Retail
+3922,10-08-2023,David,East,113368.3,4,Furniture,19753.16,30450.29,Returning,0.07,Cash,Retail
+4201,04-05-2023,Riya,North,1233.87,1,Clothing,930.54,1438.06,Returning,0.14,UPI,Online
+5202,09-04-2023,Neha,North,12342.8,3,Clothing,3208.77,4733.82,New,0.13,UPI,Online
+5091,18-09-2023,Amit,South,66679.03,4,Furniture,10727.42,17190.19,New,0.03,Credit Card,Retail
+6774,30-11-2023,Amit,West,40557.21,5,Accessories,7264.49,8982.55,Returning,0.1,Credit Card,Retail
+7407,29-11-2023,Amit,West,128348.3,3,Electronics,33444.64,49334.71,Returning,0.13,Bank Transfer,Retail
+8127,21-12-2023,Amit,West,1988.26,7,Food,195.19,294.19,Returning,0.03,Bank Transfer,Online
+7632,27-02-2023,Neha,North,7043.69,2,Clothing,2712.66,3627.23,Returning,0.03,Cash,Online
+2511,17-04-2023,Neha,West,40438.24,8,Accessories,3826.68,5550.28,New,0.09,Credit Card,Retail
+6803,20-07-2023,Arjun,North,2129.78,2,Accessories,781.6,1221.62,Returning,0.13,UPI,Retail
+8341,08-06-2023,Amit,East,3999.84,7,Food,500.79,617.51,New,0.07,Bank Transfer,Retail
+1558,03-01-2023,David,South,3180.5,2,Food,1260.16,1804.86,Returning,0.12,Bank Transfer,Retail
+6768,16-01-2023,Arjun,South,18972.01,3,Accessories,6113.42,7503.41,Returning,0.16,Cash,Online
+7224,31-07-2023,Amit,South,5652.71,8,Clothing,638.61,805.94,New,0.12,Bank Transfer,Retail
+4527,14-08-2023,Amit,West,24086.54,5,Accessories,3167.82,4832.91,Returning,0.0,Cash,Retail
+5552,28-08-2023,Neha,South,31928.0,6,Clothing,4659.14,5949.54,New,0.11,UPI,Online
+3705,18-05-2023,David,West,146879.69,5,Furniture,19255.82,29958.13,New,0.02,Cash,Online
+4841,09-09-2023,Riya,North,2644.36,1,Food,1848.02,2854.6,New,0.07,Bank Transfer,Online
+2234,06-03-2023,David,East,6753.96,4,Clothing,1406.28,1993.16,Returning,0.15,Bank Transfer,Retail
+8078,21-06-2023,Riya,West,2604.94,8,Food,243.63,351.02,Returning,0.07,Cash,Online
+8832,16-09-2023,Riya,North,16962.19,5,Clothing,3046.34,3774.63,New,0.1,Bank Transfer,Retail
+5916,28-11-2023,Amit,North,5561.94,1,Accessories,4465.96,6757.07,Returning,0.18,Cash,Retail
+2277,13-02-2023,David,North,11876.01,8,Food,1166.61,1721.38,New,0.14,Cash,Online
+1592,30-04-2023,David,North,12805.73,4,Clothing,2696.19,3489.69,Returning,0.08,UPI,Retail
+9493,11-08-2023,Amit,East,9452.89,4,Food,2107.92,2846.74,Returning,0.17,Cash,Retail
+3691,05-07-2023,Arjun,North,36799.65,3,Electronics,8619.35,13350.64,Returning,0.08,Cash,Retail
+1464,23-04-2023,Amit,South,11038.32,5,Clothing,1684.59,2264.63,New,0.03,Bank Transfer,Online
+9873,05-05-2023,David,South,174871.48,7,Electronics,23669.29,29860.0,Returning,0.16,Bank Transfer,Retail
+7304,02-03-2023,Riya,South,15028.66,3,Clothing,4492.74,5546.12,Returning,0.1,Cash,Online
+3341,08-05-2023,Arjun,East,76929.51,5,Furniture,11081.2,16697.29,New,0.08,Bank Transfer,Retail
+7898,30-06-2023,Neha,East,38429.79,7,Clothing,4783.67,6258.45,New,0.12,Bank Transfer,Online
+3817,04-02-2023,Neha,East,28494.83,5,Accessories,4160.42,5888.9,Returning,0.03,UPI,Retail
+7886,08-06-2023,Neha,South,14423.04,8,Accessories,1507.45,2008.31,New,0.1,Cash,Retail
+5845,15-05-2023,Neha,East,43348.47,2,Electronics,16456.26,24677.73,New,0.12,Bank Transfer,Online
+8501,04-04-2023,Riya,South,157276.2,7,Electronics,19118.63,26016.93,New,0.14,Cash,Online
+8627,01-11-2023,Riya,North,256971.67,5,Electronics,40462.2,56979.32,New,0.1,Bank Transfer,Online
+9244,28-05-2023,Neha,South,12644.23,2,Clothing,5143.23,6447.73,Returning,0.02,Bank Transfer,Retail
+5581,19-12-2023,Arjun,North,26123.69,8,Clothing,2230.35,3525.09,Returning,0.07,Credit Card,Retail
+7131,10-10-2023,David,North,156520.13,8,Furniture,17252.94,21338.48,Returning,0.08,Cash,Retail
+4753,18-11-2023,Arjun,South,51045.39,1,Electronics,46520.75,57577.72,Returning,0.11,UPI,Retail
+1992,21-02-2023,Riya,South,23516.66,7,Clothing,2375.45,3542.76,New,0.05,Bank Transfer,Online
+9982,11-08-2023,Amit,South,325063.52,7,Electronics,40662.2,51022.74,Returning,0.09,Credit Card,Online
+3461,05-02-2023,Amit,West,114371.15,3,Furniture,25184.39,39998.81,New,0.05,UPI,Online
+4964,14-02-2023,Riya,South,36281.31,3,Furniture,10291.61,13147.76,Returning,0.08,Credit Card,Online
+6781,04-07-2023,David,East,116924.79,5,Electronics,20365.54,25707.14,Returning,0.09,Cash,Online
+4106,11-11-2023,Amit,North,10271.28,6,Food,1373.32,1733.51,New,0.01,Bank Transfer,Online
+2749,26-01-2023,David,West,92307.73,3,Furniture,27024.06,35727.09,Returning,0.14,Bank Transfer,Online
+5851,25-03-2023,David,North,5561.48,4,Food,1140.45,1551.77,Returning,0.1,UPI,Retail
+6096,19-10-2023,Riya,West,5972.36,4,Clothing,1265.0,1671.0,New,0.11,Credit Card,Online
+9068,09-02-2023,Arjun,East,8159.73,1,Accessories,6113.91,8605.53,New,0.05,Bank Transfer,Online
+8426,05-08-2023,Riya,South,19789.73,1,Furniture,17856.1,23742.9,Returning,0.17,UPI,Retail
+6562,04-05-2023,Riya,East,30521.04,7,Clothing,3851.9,4875.17,New,0.11,Bank Transfer,Online
+7743,29-07-2023,Amit,North,128687.07,3,Electronics,40648.46,51637.53,New,0.17,UPI,Retail
+5265,14-01-2023,Arjun,North,11634.47,8,Accessories,959.07,1493.77,Returning,0.03,Bank Transfer,Online
+9145,12-12-2023,Amit,South,13910.48,5,Clothing,2435.96,3281.18,New,0.15,Credit Card,Retail
+7423,05-05-2023,Neha,West,28189.61,7,Accessories,2781.61,4443.0,Returning,0.09,Cash,Online
+2164,09-03-2023,Riya,West,17916.73,6,Accessories,2198.54,3291.09,New,0.09,Credit Card,Retail
+2660,31-12-2023,Arjun,East,19144.47,6,Clothing,2130.63,3355.43,New,0.05,Cash,Retail
+8540,02-03-2023,Riya,East,24270.28,5,Clothing,4249.44,5428.51,Returning,0.11,Credit Card,Retail
+4523,26-01-2023,Amit,East,38349.55,1,Electronics,26483.92,40896.67,Returning,0.06,Cash,Retail
+1041,28-10-2023,Arjun,East,12102.58,2,Furniture,4395.33,6254.65,Returning,0.03,Bank Transfer,Online
+1615,12-04-2023,Amit,South,2259.47,6,Food,260.86,385.12,Returning,0.02,Bank Transfer,Online
+9204,11-02-2023,Amit,East,25822.28,5,Accessories,3730.63,5841.05,Returning,0.12,Cash,Retail
+5224,08-05-2023,Neha,West,12355.11,6,Food,1454.34,2166.55,Returning,0.05,Credit Card,Online
+1477,27-06-2023,Arjun,West,102849.28,3,Electronics,29685.9,37686.62,Returning,0.09,Bank Transfer,Retail
+9327,01-04-2023,David,South,161404.13,6,Furniture,24775.32,31280.45,Returning,0.14,Cash,Online
+9159,13-01-2023,Riya,East,59275.52,6,Electronics,8842.84,11600.42,Returning,0.15,Bank Transfer,Retail
+9857,10-02-2023,David,West,30465.46,2,Furniture,13199.75,16375.16,New,0.07,UPI,Retail
+3434,10-03-2023,Amit,North,31278.96,6,Accessories,4255.55,5761.25,Returning,0.1,Bank Transfer,Retail
+7901,07-03-2023,Amit,East,34061.61,7,Accessories,4165.34,5848.99,New,0.17,Cash,Online
+7855,28-11-2023,Neha,West,35951.81,5,Accessories,5481.15,8223.76,New,0.13,Credit Card,Retail
+3458,03-02-2023,Arjun,South,191512.62,6,Electronics,24458.75,36927.92,Returning,0.14,UPI,Retail
+4501,01-08-2023,David,North,13761.43,8,Food,1204.68,1815.66,New,0.05,Cash,Retail
+4493,30-10-2023,Amit,East,24586.5,7,Clothing,2845.31,3948.11,Returning,0.11,Bank Transfer,Online
+5605,13-04-2023,David,South,109528.69,4,Furniture,23499.94,30015.62,Returning,0.09,Bank Transfer,Online
+3739,07-06-2023,Amit,West,9632.34,8,Clothing,867.32,1205.45,New,0.0,UPI,Retail
+5918,06-01-2023,David,East,33109.72,6,Furniture,4250.04,6314.46,Returning,0.13,Credit Card,Retail
+8388,04-07-2023,Amit,West,8317.53,6,Accessories,1082.97,1440.31,New,0.04,Credit Card,Online
+8993,22-06-2023,David,East,11632.9,4,Food,1963.96,2989.55,New,0.03,UPI,Online
+6323,17-01-2023,David,West,151360.22,3,Electronics,41641.61,51176.81,New,0.01,Credit Card,Retail
+2354,19-11-2023,Neha,East,42716.25,1,Electronics,29731.96,47352.14,New,0.1,Credit Card,Online
+2812,13-06-2023,David,North,108030.32,3,Furniture,24839.97,38578.81,New,0.07,Credit Card,Retail
+5755,05-12-2023,Arjun,North,41005.91,1,Electronics,27122.85,42513.75,Returning,0.04,Credit Card,Retail
+3928,25-11-2023,Amit,North,67137.61,2,Electronics,24409.12,37900.55,New,0.11,Bank Transfer,Online
+3932,14-12-2023,Arjun,East,29183.01,8,Accessories,3030.17,4176.41,Returning,0.13,Credit Card,Online
+8579,12-12-2023,Neha,East,10391.11,3,Clothing,2840.79,3847.53,New,0.1,UPI,Retail
+5933,16-06-2023,Amit,West,145742.35,7,Electronics,15956.26,21576.03,Returning,0.04,Cash,Retail
+5640,23-12-2023,Riya,West,2604.67,2,Food,961.33,1344.99,Returning,0.03,UPI,Online
+2930,29-12-2023,Neha,North,1878.83,1,Clothing,1740.0,2248.26,New,0.16,Cash,Retail
+2025,21-01-2023,Arjun,South,2509.81,6,Food,317.92,497.76,Returning,0.16,Bank Transfer,Online
+3133,07-03-2023,Arjun,East,229793.87,4,Electronics,46273.41,58884.17,Returning,0.02,UPI,Retail
+2948,01-04-2023,Arjun,East,2838.49,6,Food,350.41,476.67,New,0.01,Bank Transfer,Retail
+6717,01-08-2023,Neha,East,256898.11,8,Electronics,20489.91,32505.72,New,0.01,Bank Transfer,Online
+8515,24-06-2023,Neha,North,129271.18,8,Electronics,11793.67,16754.87,Returning,0.04,Credit Card,Online
+2391,13-03-2023,David,South,23303.06,1,Furniture,18537.15,25327.55,New,0.08,Credit Card,Retail
+7280,02-02-2023,Riya,West,12989.47,2,Accessories,5899.92,7567.29,Returning,0.14,Credit Card,Online
+8074,31-05-2023,David,North,9127.29,7,Clothing,1102.01,1498.25,New,0.13,Bank Transfer,Online
+2804,18-02-2023,Arjun,South,19132.47,5,Clothing,2759.64,3920.01,Returning,0.02,Credit Card,Online
+2624,12-07-2023,Neha,West,18080.01,6,Clothing,2552.29,3125.61,Returning,0.04,UPI,Online
+2551,08-01-2023,Neha,South,39485.09,5,Accessories,7102.9,8697.42,New,0.09,UPI,Online
+1252,20-12-2023,Arjun,South,3610.33,4,Food,647.24,949.37,Returning,0.05,Bank Transfer,Online
+7236,08-08-2023,Riya,West,38962.18,8,Clothing,3867.57,5050.97,New,0.04,Bank Transfer,Retail
+7390,29-03-2023,Riya,North,267682.41,5,Electronics,44352.71,57844.74,New,0.07,Credit Card,Retail
+3035,24-03-2023,Neha,East,6582.01,3,Food,1892.74,2454.4,Returning,0.11,Cash,Online
+5222,08-07-2023,Arjun,North,6178.52,8,Food,596.48,784.6,Returning,0.02,Cash,Retail
+4695,04-08-2023,Neha,West,37177.29,3,Furniture,10302.19,12680.57,New,0.02,UPI,Retail
+2275,12-03-2023,Neha,South,135838.44,6,Electronics,20079.42,25740.53,Returning,0.12,Credit Card,Retail
+7283,27-05-2023,Amit,South,51108.48,6,Accessories,5818.26,8594.74,New,0.01,UPI,Retail
+2187,19-09-2023,David,South,3308.25,5,Food,441.24,689.28,Returning,0.04,UPI,Online
+6690,12-07-2023,Amit,South,73804.07,2,Furniture,23850.16,37176.83,Returning,0.01,Credit Card,Online
+7645,08-11-2023,Amit,West,33865.56,1,Electronics,26366.3,34494.0,Returning,0.02,UPI,Online
+4899,22-10-2023,Arjun,North,176083.39,6,Electronics,20857.18,30617.24,Returning,0.04,Cash,Retail
+2966,11-08-2023,Riya,North,90588.51,5,Furniture,14139.9,19362.08,New,0.06,Credit Card,Online
+7346,10-03-2023,David,South,12555.45,5,Food,2153.28,2725.34,Returning,0.08,UPI,Retail
+6316,09-04-2023,David,West,196301.23,6,Electronics,22587.52,35195.45,Returning,0.07,UPI,Retail
+9005,11-08-2023,Amit,South,8394.29,5,Accessories,1344.78,1865.43,Returning,0.1,Credit Card,Retail
+6145,13-01-2023,Arjun,East,153765.88,4,Electronics,33418.8,46264.42,Returning,0.17,Bank Transfer,Retail
+8802,05-08-2023,David,South,12605.24,7,Clothing,1420.55,1936.0,New,0.07,UPI,Online
+6076,20-11-2023,Riya,West,7701.26,6,Food,1092.71,1344.95,Returning,0.05,UPI,Online
+2443,22-08-2023,Arjun,West,116160.58,5,Furniture,15957.34,24658.26,New,0.06,UPI,Retail
+4792,20-08-2023,David,East,16899.29,3,Clothing,4063.14,6553.45,Returning,0.14,Cash,Retail
+6363,05-11-2023,Neha,South,87157.51,2,Electronics,29050.66,46498.2,Returning,0.06,Cash,Retail
+2678,14-04-2023,Arjun,South,14017.03,8,Food,1510.03,1917.81,Returning,0.09,Credit Card,Online
+8690,24-10-2023,Arjun,South,2939.56,2,Food,1414.64,1757.54,Returning,0.16,UPI,Online
+2707,04-02-2023,David,West,4807.86,2,Food,1809.96,2788.8,New,0.14,Cash,Online
+7539,21-09-2023,Neha,South,281759.94,7,Electronics,32244.17,41846.82,New,0.04,Credit Card,Online
+4959,16-11-2023,Riya,South,36019.2,4,Furniture,5997.38,9470.49,New,0.05,Bank Transfer,Online
+4869,23-09-2023,Arjun,East,10357.43,4,Food,2159.65,2842.97,Returning,0.09,Bank Transfer,Online
+3511,25-08-2023,Neha,North,60433.89,4,Electronics,10296.51,15857.74,Returning,0.05,Bank Transfer,Online
+9482,18-03-2023,Riya,North,244653.31,7,Furniture,31838.32,39784.51,New,0.12,Cash,Retail
+7225,25-12-2023,Neha,North,12121.2,2,Accessories,5181.8,7159.66,Returning,0.15,Credit Card,Online
+6671,27-01-2023,David,South,15166.55,4,Clothing,2895.27,4203.03,New,0.1,Cash,Online
+4392,21-01-2023,Neha,East,8418.72,1,Furniture,5876.5,9469.41,New,0.11,UPI,Retail
+3937,08-01-2023,Riya,South,94771.13,3,Furniture,24678.15,32326.92,New,0.02,Bank Transfer,Retail
+6932,10-03-2023,Neha,North,5682.75,1,Accessories,3799.85,5804.76,New,0.02,Credit Card,Online
+3747,24-03-2023,Amit,South,32171.92,6,Accessories,4502.03,5526.95,Returning,0.03,Credit Card,Retail
+6385,02-02-2023,David,North,25873.04,4,Accessories,5174.38,7882.41,New,0.18,UPI,Online
+9069,15-02-2023,Neha,East,1328.23,1,Clothing,987.68,1464.78,New,0.09,Bank Transfer,Retail
+2724,23-03-2023,David,East,8206.88,1,Furniture,6423.83,8220.52,Returning,0.0,Bank Transfer,Retail
+8292,04-08-2023,David,North,87197.88,3,Furniture,22307.25,35401.26,Returning,0.18,Cash,Online
+1523,20-03-2023,Arjun,West,121720.06,7,Furniture,16131.88,21131.74,Returning,0.18,Cash,Retail
+3344,20-06-2023,Riya,South,216768.32,8,Furniture,25197.63,32330.88,New,0.16,Cash,Online
+9128,15-11-2023,Arjun,East,42744.38,2,Furniture,17669.99,23556.69,Returning,0.09,UPI,Retail
+9503,02-12-2023,David,East,17116.38,1,Electronics,15190.13,18703.82,New,0.08,Credit Card,Retail
+7956,07-01-2023,David,East,3483.19,6,Food,536.92,669.74,Returning,0.13,Credit Card,Online
+6302,27-09-2023,Neha,North,38495.65,6,Accessories,5316.88,7155.83,Returning,0.1,Credit Card,Retail
+8321,23-10-2023,Riya,East,7462.66,4,Food,1537.42,2161.16,Returning,0.14,Bank Transfer,Online
+7851,23-09-2023,Neha,South,217152.19,7,Furniture,22922.95,32661.93,New,0.05,Bank Transfer,Online
+9732,18-11-2023,David,South,27302.25,8,Clothing,2498.84,3711.53,New,0.08,Bank Transfer,Retail
+6464,19-12-2023,Arjun,South,176894.46,8,Furniture,17098.62,24449.53,Returning,0.1,Credit Card,Retail
+2221,02-08-2023,Riya,West,121353.7,5,Electronics,21952.34,28987.28,Returning,0.16,Credit Card,Online
+2530,25-08-2023,Arjun,East,11034.12,4,Food,2428.28,2981.18,New,0.07,Credit Card,Retail
+3738,01-11-2023,Riya,West,16501.2,5,Accessories,2081.81,3330.53,Returning,0.01,Cash,Online
+4637,24-02-2023,David,North,85964.23,3,Furniture,18609.84,29394.9,Returning,0.03,Cash,Online
+3926,20-06-2023,Riya,South,15110.41,1,Furniture,10979.05,17586.3,Returning,0.14,Cash,Online
+4992,12-10-2023,Amit,East,16788.85,2,Electronics,7710.34,9730.42,Returning,0.14,Cash,Retail
+6689,29-07-2023,David,West,1390.82,2,Food,638.42,795.0,Returning,0.13,Cash,Retail
+3198,02-04-2023,Riya,North,9092.14,4,Food,2001.11,2552.66,New,0.11,Bank Transfer,Online
+7017,10-12-2023,Arjun,North,61405.37,2,Electronics,25217.93,36602.83,Returning,0.16,UPI,Retail
+3431,06-06-2023,Riya,West,265914.4,7,Electronics,31715.32,39819.5,New,0.05,Credit Card,Retail
+6792,12-07-2023,Arjun,South,4685.88,3,Food,1179.78,1632.57,Returning,0.04,Credit Card,Retail
+3917,06-12-2023,David,West,157179.83,8,Electronics,16474.6,21313.02,New,0.08,Credit Card,Online
+6022,14-04-2023,David,South,2871.72,3,Clothing,769.61,1121.37,Returning,0.15,Bank Transfer,Retail
+6689,29-01-2023,Amit,West,53913.87,4,Furniture,11836.75,14489.49,New,0.07,Bank Transfer,Online
+4044,05-02-2023,Amit,North,6668.44,8,Clothing,739.29,918.06,New,0.09,Bank Transfer,Retail
+4766,18-11-2023,Neha,West,38159.26,6,Clothing,4410.91,6385.82,New,0.0,UPI,Online
+9287,27-09-2023,Neha,West,101027.76,5,Furniture,14205.75,20352.95,New,0.01,Cash,Retail
+3261,18-07-2023,Amit,East,37299.16,2,Electronics,15889.88,22119.71,Returning,0.16,Credit Card,Online
+6500,11-04-2023,Amit,East,180301.9,8,Furniture,17900.85,26841.7,Returning,0.16,UPI,Retail
+4461,29-07-2023,Amit,West,17019.77,7,Food,1941.22,2799.75,New,0.13,Credit Card,Online
+5449,24-07-2023,Riya,North,76774.01,4,Electronics,12230.46,19622.41,New,0.02,UPI,Online
+5468,25-04-2023,Amit,East,1826.49,1,Accessories,1588.71,1996.71,Returning,0.09,Credit Card,Online
+4384,05-01-2023,Neha,North,5380.08,1,Clothing,4118.95,6388.15,Returning,0.16,Bank Transfer,Online
+6851,09-10-2023,Amit,East,135651.29,8,Electronics,11699.09,17411.36,Returning,0.03,UPI,Retail
+8375,16-01-2023,David,South,10288.92,8,Food,1151.35,1526.43,New,0.16,Credit Card,Online
+1048,18-05-2023,David,West,82705.81,4,Electronics,17121.88,21136.55,Returning,0.02,Credit Card,Retail
+9008,05-10-2023,Amit,North,16517.62,7,Accessories,1714.21,2624.71,New,0.1,Credit Card,Online
+7968,07-11-2023,Neha,North,11221.12,7,Food,1191.36,1726.28,New,0.07,Cash,Online
+6247,01-11-2023,Riya,North,21658.82,4,Furniture,4013.92,5541.92,Returning,0.02,UPI,Retail
+8777,16-08-2023,Riya,South,184516.05,7,Furniture,18710.6,27940.19,Returning,0.06,Credit Card,Online
+2453,20-10-2023,Arjun,South,18345.62,3,Clothing,4078.32,6537.93,New,0.06,Cash,Retail
+8703,16-11-2023,Riya,West,54790.84,8,Clothing,4483.47,6943.29,Returning,0.01,Cash,Online
+4827,19-03-2023,Neha,South,124516.88,4,Electronics,29078.59,36986.39,Returning,0.16,Credit Card,Online
+4139,28-07-2023,Arjun,South,52203.02,2,Electronics,20887.09,26793.41,Returning,0.03,Bank Transfer,Online
+8727,16-05-2023,David,North,1146.8,1,Food,874.88,1215.66,New,0.06,Cash,Online
+1814,29-03-2023,Neha,East,5213.89,7,Food,566.94,786.46,New,0.05,UPI,Online
+3359,29-12-2023,Riya,East,13987.44,6,Food,1636.65,2436.18,New,0.04,Bank Transfer,Retail
+7579,11-11-2023,Arjun,East,12905.52,2,Accessories,5716.77,7350.3,Returning,0.12,Bank Transfer,Online
+3152,16-02-2023,Riya,South,1188.27,3,Food,288.05,424.96,Returning,0.07,Credit Card,Online
+9737,17-11-2023,Neha,West,72591.41,7,Electronics,9619.46,12589.31,Returning,0.18,UPI,Online
+8609,13-08-2023,Neha,East,7236.72,1,Electronics,6990.74,8623.35,Returning,0.16,Cash,Online
+3276,30-10-2023,Neha,East,36898.02,2,Furniture,14497.15,18915.23,Returning,0.02,Cash,Online
+8858,02-08-2023,Arjun,South,25428.83,4,Clothing,4702.18,6996.91,New,0.09,Bank Transfer,Online
+8862,07-01-2023,Neha,South,332.99,1,Food,275.17,371.78,Returning,0.1,Cash,Retail
+7955,03-07-2023,Arjun,East,1927.66,1,Clothing,1410.9,2007.01,New,0.04,Cash,Online
+2641,30-11-2023,Amit,South,5651.96,6,Accessories,725.59,1028.91,Returning,0.08,Bank Transfer,Retail
+2903,15-04-2023,Arjun,West,1165.28,5,Food,189.6,263.51,Returning,0.12,Cash,Retail
+1906,23-03-2023,Amit,South,6182.28,1,Accessories,5149.64,6571.49,Returning,0.06,Credit Card,Online
+5750,02-11-2023,Neha,North,99606.48,4,Electronics,20614.29,26984.42,New,0.08,Credit Card,Online
+4704,07-12-2023,Amit,East,7917.27,3,Accessories,2241.99,2793.82,New,0.06,Cash,Retail
+9513,17-06-2023,Riya,North,41236.64,5,Accessories,6425.7,8994.4,Returning,0.08,Credit Card,Online
+5594,23-05-2023,Arjun,South,186702.28,6,Electronics,26460.11,33927.85,New,0.08,Credit Card,Retail
+3489,03-08-2023,Neha,South,42732.11,1,Electronics,40462.87,51952.37,New,0.18,UPI,Online
+6700,27-03-2023,Arjun,North,257146.88,7,Electronics,28374.95,39438.51,New,0.07,Cash,Retail
+3040,02-08-2023,David,South,128538.99,5,Furniture,21608.24,27156.99,New,0.05,Bank Transfer,Online
+3003,12-03-2023,Arjun,South,9798.93,6,Food,1294.23,1707.46,Returning,0.04,Bank Transfer,Online
+6043,24-02-2023,David,West,137434.12,8,Furniture,14018.27,17593.87,New,0.02,Credit Card,Retail
+4935,08-07-2023,David,West,7805.96,5,Food,1338.48,1746.19,Returning,0.11,Bank Transfer,Online
+5585,09-01-2023,Riya,East,1233.87,1,Food,949.18,1270.08,New,0.03,Bank Transfer,Retail
+5993,04-04-2023,Amit,South,13147.71,5,Food,1903.45,2833.21,New,0.07,Credit Card,Retail
+5745,01-08-2023,Arjun,West,8125.85,8,Accessories,733.05,1057.51,New,0.04,Cash,Retail
+3921,18-04-2023,Amit,North,2037.97,2,Food,795.65,1062.58,Returning,0.04,Credit Card,Retail
+4947,06-09-2023,Arjun,South,9488.94,5,Food,1801.34,2259.27,Returning,0.16,UPI,Online
+6962,25-09-2023,Riya,South,11832.24,7,Clothing,1629.37,2059.7,New,0.18,Bank Transfer,Retail
+3226,22-12-2023,David,North,4284.04,1,Clothing,3682.49,4762.56,New,0.1,UPI,Online
+1749,08-08-2023,Amit,East,198976.97,6,Furniture,24796.49,34743.52,Returning,0.05,Bank Transfer,Retail
+6220,31-10-2023,Arjun,South,10365.37,8,Food,960.17,1496.6,New,0.13,UPI,Retail
+7888,05-03-2023,Neha,West,2556.37,2,Food,1028.39,1529.07,Returning,0.16,Credit Card,Online
+2921,15-06-2023,Neha,West,10436.99,5,Food,1824.61,2377.48,Returning,0.12,Credit Card,Online
+8873,30-04-2023,Arjun,North,3549.89,2,Food,1504.91,1848.3,Returning,0.04,Bank Transfer,Online
+4154,30-07-2023,David,West,31483.31,5,Accessories,4982.87,6658.27,New,0.05,Cash,Retail
+7846,26-04-2023,Amit,South,180314.78,6,Electronics,26656.85,32717.93,Returning,0.08,UPI,Retail
+1694,17-05-2023,Riya,East,110052.68,6,Furniture,15033.15,19797.07,New,0.07,UPI,Retail
+5580,19-12-2023,Neha,East,40186.11,3,Furniture,10335.01,14161.26,New,0.05,Bank Transfer,Retail
+3921,06-03-2023,Amit,South,15800.65,8,Food,1456.29,2053.87,Returning,0.04,Cash,Retail
+3686,21-01-2023,Amit,East,6658.99,1,Accessories,5631.71,7381.0,New,0.1,Credit Card,Online
+7935,08-01-2023,Amit,East,31386.6,1,Furniture,23992.71,35341.2,Returning,0.11,UPI,Online
+1517,08-12-2023,David,East,529.02,1,Food,382.49,542.61,Returning,0.03,UPI,Online
+5581,10-04-2023,Neha,East,12438.15,5,Clothing,2002.27,2594.33,New,0.04,Credit Card,Online
+7101,06-09-2023,David,East,2928.52,5,Food,466.39,702.1,New,0.17,Credit Card,Online
+8863,06-09-2023,Arjun,East,4024.52,1,Clothing,3024.15,4571.52,Returning,0.12,Credit Card,Online
+4644,07-08-2023,Amit,South,26740.64,6,Accessories,3655.45,4528.72,New,0.02,Credit Card,Retail
+6643,27-10-2023,David,West,5272.18,8,Food,626.55,767.35,Returning,0.14,Cash,Retail
+1144,21-03-2023,Amit,North,11483.78,3,Accessories,2887.7,4573.72,Returning,0.16,Bank Transfer,Online
+2763,17-05-2023,Riya,East,212558.6,8,Furniture,20785.64,28920.35,New,0.08,UPI,Retail
+4535,18-02-2023,Riya,North,34718.81,7,Accessories,3832.57,5107.1,New,0.03,UPI,Retail
+9636,11-10-2023,Amit,North,4442.04,1,Clothing,3421.25,4545.96,Returning,0.02,Cash,Online
+8619,07-05-2023,David,South,16547.23,7,Food,1608.28,2498.2,New,0.05,Cash,Retail
+6343,30-06-2023,David,East,43352.53,8,Clothing,3998.97,5870.03,New,0.08,UPI,Retail
+9462,14-10-2023,Riya,South,8010.65,1,Accessories,6524.38,8705.0,New,0.08,Bank Transfer,Retail
+6295,22-04-2023,Amit,West,8410.81,6,Food,935.37,1501.48,Returning,0.07,Credit Card,Retail
+2128,30-05-2023,David,North,21807.77,3,Accessories,5270.85,7635.36,New,0.05,UPI,Retail
+7815,19-04-2023,Amit,South,183845.32,8,Furniture,16723.12,26340.2,Returning,0.13,Credit Card,Retail
+9396,17-05-2023,Neha,South,417080.05,8,Electronics,35420.38,53230.67,Returning,0.02,Cash,Online
+9175,09-05-2023,Arjun,South,52355.44,5,Furniture,9236.6,11367.49,New,0.08,UPI,Online
+5486,21-04-2023,David,South,1384.41,7,Food,173.91,221.49,New,0.11,Cash,Online
+4407,11-07-2023,Amit,North,2170.12,1,Food,1733.8,2365.26,Returning,0.08,Cash,Retail
+1626,17-03-2023,Amit,North,544.52,1,Food,385.25,588.68,Returning,0.08,Bank Transfer,Online
+7286,10-11-2023,Riya,East,14116.82,8,Clothing,1507.0,1961.55,New,0.1,Bank Transfer,Online
+8982,18-06-2023,Neha,East,6734.15,3,Food,1688.09,2260.66,New,0.01,UPI,Online
+3771,11-02-2023,Neha,East,168550.76,7,Electronics,22882.92,28529.22,Returning,0.16,UPI,Retail
+2576,28-03-2023,Neha,West,186285.51,8,Electronics,22136.07,27794.89,New,0.16,Credit Card,Online
+7839,13-04-2023,David,South,38529.17,6,Accessories,4358.29,6534.61,Returning,0.02,Credit Card,Online
+7200,08-03-2023,David,North,4156.28,2,Clothing,1820.58,2378.4,New,0.13,Cash,Online
+7800,13-09-2023,Neha,West,2303.51,6,Food,327.25,432.06,Returning,0.11,Credit Card,Retail
+9045,11-04-2023,Riya,West,3793.21,1,Clothing,2875.34,4239.71,New,0.11,Cash,Online
+7359,18-06-2023,Arjun,West,18675.2,1,Furniture,17025.72,21416.5,Returning,0.13,Credit Card,Retail
+8420,23-03-2023,Arjun,West,102851.5,6,Furniture,13274.04,18062.98,Returning,0.05,Bank Transfer,Retail
+5169,02-02-2023,Neha,West,115703.24,6,Electronics,15243.21,21902.28,Returning,0.12,UPI,Online
+1226,06-03-2023,Riya,North,11353.84,3,Clothing,2829.43,3917.74,New,0.03,Cash,Retail
+4910,29-08-2023,Riya,North,75597.49,6,Electronics,10677.77,13179.12,Returning,0.04,Cash,Online
+5774,22-01-2023,David,West,20470.24,8,Accessories,2097.44,2673.49,Returning,0.04,UPI,Retail
+2999,11-08-2023,Riya,South,828.08,4,Food,178.01,244.27,Returning,0.15,Credit Card,Retail
+3189,28-02-2023,Arjun,South,115519.43,6,Furniture,15706.95,21052.18,New,0.09,Cash,Online
+8276,13-12-2023,Neha,West,413292.94,7,Electronics,47166.4,59411.79,Returning,0.01,Bank Transfer,Retail
+3894,24-10-2023,Riya,East,52791.87,6,Furniture,7138.42,10308.33,New,0.15,Bank Transfer,Retail
+5997,09-02-2023,Amit,East,8246.87,8,Clothing,783.03,1236.24,New,0.17,Cash,Online
+1386,28-05-2023,Riya,South,11320.77,2,Clothing,4732.08,6719.05,Returning,0.16,Bank Transfer,Online
+9336,24-07-2023,David,South,88796.11,3,Furniture,25370.55,31495.45,New,0.06,Cash,Online
+1270,11-11-2023,Amit,North,22615.88,3,Accessories,5168.84,7748.96,Returning,0.03,Cash,Online
+9653,12-10-2023,Amit,North,148950.83,6,Furniture,16175.59,25404.12,Returning,0.02,UPI,Online
+3125,21-08-2023,Neha,East,155380.08,4,Electronics,30783.19,42680.1,New,0.09,UPI,Online
+6307,28-04-2023,Arjun,South,46574.43,5,Electronics,8311.3,11019.74,Returning,0.15,Credit Card,Retail
+8661,07-08-2023,Neha,North,16158.92,1,Electronics,12201.9,17688.76,New,0.09,Bank Transfer,Online
+7565,24-03-2023,Neha,South,8237.96,8,Food,783.02,1244.55,Returning,0.17,UPI,Retail
+4893,16-10-2023,Riya,East,4228.86,1,Clothing,2925.4,4613.85,New,0.08,Cash,Online
+8267,06-10-2023,Amit,East,212533.29,6,Furniture,28936.95,36215.3,New,0.02,Bank Transfer,Online
+4973,24-01-2023,Amit,South,2786.18,2,Clothing,1009.63,1504.14,Returning,0.07,Bank Transfer,Retail
+5263,18-01-2023,Neha,North,298274.99,6,Electronics,36485.78,51665.27,New,0.04,UPI,Online
+3662,07-05-2023,Arjun,East,31711.06,1,Furniture,29754.09,36940.44,Returning,0.14,Bank Transfer,Retail
+9284,31-01-2023,David,West,1779.05,1,Food,1704.88,2138.71,New,0.17,Credit Card,Online
+5532,16-05-2023,Riya,South,3858.46,4,Food,855.02,1123.96,Returning,0.14,Credit Card,Online
+4060,02-09-2023,Riya,North,134681.78,4,Electronics,27125.81,35710.18,New,0.06,UPI,Retail
+2540,16-05-2023,Amit,South,21299.76,2,Furniture,8133.12,12127.57,New,0.12,Credit Card,Retail
+6024,04-10-2023,Arjun,West,75747.06,3,Electronics,20851.07,28221.21,New,0.11,Cash,Retail
+3384,11-12-2023,Neha,West,23350.43,1,Furniture,21524.69,27920.7,Returning,0.16,Credit Card,Online
+9687,01-05-2023,David,North,15132.26,1,Furniture,13350.98,17691.97,Returning,0.14,Credit Card,Retail
+7925,05-11-2023,David,East,9775.65,3,Accessories,2180.77,3423.77,Returning,0.05,Bank Transfer,Online
+6872,02-04-2023,Arjun,South,6988.07,6,Food,1096.16,1419.88,Returning,0.18,Credit Card,Online
+6516,25-05-2023,Amit,East,32633.25,5,Furniture,5079.29,6749.7,New,0.03,Cash,Online
+4976,21-04-2023,Arjun,North,13577.85,2,Furniture,4803.97,7512.34,New,0.1,Credit Card,Retail
+4605,14-04-2023,Amit,North,281685.75,7,Electronics,36890.1,48530.54,Returning,0.17,UPI,Online
+5880,24-01-2023,Amit,West,128487.39,4,Electronics,26381.17,34808.64,Returning,0.08,UPI,Online
+6948,11-08-2023,Amit,South,5184.87,6,Food,633.34,976.83,New,0.12,UPI,Retail
+8262,30-08-2023,Neha,South,7275.04,4,Clothing,1344.6,2128.75,New,0.15,Cash,Retail
+2148,03-03-2023,David,East,3595.65,6,Accessories,437.16,665.74,New,0.1,Cash,Online
+5100,15-02-2023,Arjun,West,46519.12,2,Furniture,20227.88,27539.09,Returning,0.16,Cash,Online
+1528,16-07-2023,Amit,South,85529.08,5,Electronics,16357.73,20273.77,New,0.16,Cash,Retail
+4464,02-08-2023,Arjun,West,3646.78,2,Clothing,1552.79,2065.88,New,0.12,Cash,Online
+4191,05-01-2023,Neha,West,3795.66,8,Food,337.25,503.4,New,0.06,Cash,Retail
+9455,14-04-2023,Amit,North,12456.75,6,Food,1719.78,2148.64,New,0.03,Bank Transfer,Retail
+7365,11-01-2023,David,East,201379.96,7,Furniture,28478.83,34841.15,Returning,0.17,Bank Transfer,Online
+9414,09-02-2023,Neha,North,12544.68,2,Furniture,5334.06,7452.15,New,0.16,Bank Transfer,Retail
+7247,22-10-2023,David,West,28836.69,5,Accessories,4786.98,6299.16,Returning,0.08,Cash,Online
+7851,16-01-2023,Neha,East,7846.26,2,Accessories,3199.38,4242.37,Returning,0.08,UPI,Retail
+2296,24-08-2023,Neha,West,173668.17,3,Electronics,44750.43,58315.71,Returning,0.01,UPI,Retail
+3863,15-11-2023,David,South,31442.97,4,Accessories,5754.82,8946.6,Returning,0.12,Cash,Retail
+7326,15-08-2023,Riya,South,12499.28,4,Accessories,2133.16,3366.8,Returning,0.07,UPI,Retail
+1206,03-06-2023,Arjun,South,6421.63,7,Clothing,711.02,943.09,New,0.03,Credit Card,Retail
+5189,02-12-2023,Arjun,North,56615.71,1,Electronics,42567.8,59092.45,Returning,0.04,Cash,Online
+3529,09-04-2023,David,East,108504.75,8,Furniture,9272.28,14907.09,New,0.09,Bank Transfer,Retail
+7817,30-09-2023,David,North,184088.02,6,Furniture,24129.22,34203.83,New,0.1,Cash,Online
+7518,06-10-2023,David,East,261725.07,8,Furniture,31530.4,39815.34,New,0.18,UPI,Online
+5733,23-04-2023,Neha,North,304311.66,6,Electronics,37486.0,52968.49,Returning,0.04,Bank Transfer,Retail
+2503,05-11-2023,Amit,East,8643.85,7,Clothing,858.82,1255.65,New,0.02,Cash,Online
+4474,14-01-2023,Arjun,North,259833.87,6,Electronics,31611.81,45538.53,Returning,0.05,UPI,Online
+4750,15-06-2023,Neha,North,3413.79,4,Food,667.02,884.58,Returning,0.04,Credit Card,Retail
+6400,15-07-2023,Amit,North,19835.85,8,Clothing,2205.59,2773.39,Returning,0.11,Bank Transfer,Online
+8745,01-12-2023,Riya,East,96444.68,8,Furniture,9530.79,12273.37,Returning,0.02,Credit Card,Online
+6939,13-12-2023,David,South,2695.81,5,Food,401.86,547.77,Returning,0.02,Cash,Retail
+5366,05-01-2023,David,North,106842.68,4,Electronics,20133.23,30180.77,New,0.11,Bank Transfer,Retail
+5479,07-12-2023,Riya,North,3265.97,3,Food,895.81,1213.49,New,0.1,UPI,Online
+8888,08-12-2023,Neha,East,41195.88,3,Furniture,11139.53,14037.15,Returning,0.02,Cash,Retail
+9938,17-03-2023,Riya,West,16322.68,3,Furniture,3886.02,5685.72,Returning,0.04,UPI,Online
+9353,23-12-2023,Neha,North,16031.36,3,Clothing,3526.15,5686.87,Returning,0.06,Credit Card,Online
+6231,17-10-2023,Neha,North,129729.51,8,Furniture,13246.28,16785.41,New,0.03,Cash,Retail
+6066,01-04-2023,David,East,5172.39,2,Food,1687.01,2656.21,New,0.03,Credit Card,Retail
+5246,29-07-2023,Riya,North,33062.35,6,Clothing,5165.99,6459.81,Returning,0.15,Bank Transfer,Retail
+5153,17-05-2023,Amit,South,11954.73,8,Clothing,1121.43,1733.2,New,0.14,UPI,Online
+6659,24-09-2023,Arjun,West,11889.24,7,Accessories,1412.44,1745.21,Returning,0.03,Credit Card,Retail
+5410,10-09-2023,David,North,3438.03,3,Accessories,992.18,1352.63,New,0.15,Cash,Online
+8468,29-06-2023,Arjun,North,8090.0,4,Food,1362.37,2079.48,Returning,0.03,Credit Card,Retail
+7086,14-06-2023,Neha,South,216091.87,4,Electronics,41158.91,54637.54,Returning,0.01,UPI,Retail
+3720,16-03-2023,Amit,West,9098.38,5,Clothing,1388.04,2129.35,New,0.15,Bank Transfer,Retail
+7086,09-08-2023,David,South,172745.78,5,Furniture,24376.76,35671.85,New,0.03,Cash,Retail
+9762,06-08-2023,Neha,North,34801.53,1,Electronics,23476.81,34836.43,New,0.0,Credit Card,Online
+8641,12-02-2023,Riya,West,6612.27,1,Clothing,4540.7,6677.78,Returning,0.01,UPI,Online
+9896,09-10-2023,Neha,East,15934.57,3,Accessories,5281.19,6464.11,New,0.18,Credit Card,Retail
+6252,20-01-2023,Arjun,East,16054.33,5,Clothing,2276.4,3471.2,Returning,0.07,Cash,Retail
+1624,01-11-2023,Amit,South,9264.7,3,Accessories,2322.74,3682.5,Returning,0.16,Credit Card,Online
+3010,06-08-2023,Arjun,West,7169.92,4,Clothing,1217.25,1839.03,Returning,0.03,UPI,Retail
+2787,02-03-2023,Neha,North,276147.55,8,Furniture,28043.45,37582.75,Returning,0.08,Credit Card,Online
+9616,23-08-2023,Arjun,North,7300.71,2,Clothing,2362.67,3743.16,Returning,0.02,UPI,Retail
+1482,09-12-2023,David,North,16049.17,5,Clothing,2963.62,3626.16,Returning,0.11,UPI,Online
+7661,14-08-2023,Arjun,South,5968.11,8,Clothing,581.42,909.62,New,0.18,Cash,Retail
+2492,26-06-2023,Amit,West,15124.68,3,Clothing,3983.91,5099.83,New,0.01,Cash,Online
+1295,15-11-2023,Neha,North,4558.71,2,Clothing,2047.63,2507.97,Returning,0.09,Bank Transfer,Retail
+5384,28-10-2023,Amit,North,1222.24,4,Food,219.75,320.03,Returning,0.05,Bank Transfer,Retail
+4650,29-04-2023,Riya,West,305365.2,7,Electronics,35088.7,47604.24,Returning,0.08,Bank Transfer,Online
+4069,12-01-2023,Arjun,South,63363.59,2,Furniture,28711.32,36815.04,Returning,0.14,Bank Transfer,Retail
+5794,04-03-2023,Neha,East,31220.24,7,Accessories,2902.55,4638.74,New,0.04,Cash,Online
+6655,07-01-2023,David,West,49302.83,8,Furniture,4848.24,6190.5,New,0.0,UPI,Online
+4108,19-05-2023,Arjun,East,13985.04,7,Food,1459.97,2008.63,New,0.01,Cash,Online
+3842,19-07-2023,Arjun,North,9286.85,4,Clothing,1932.98,2532.65,New,0.08,Cash,Retail
+9756,16-05-2023,David,North,19503.23,8,Food,1808.99,2591.58,New,0.06,Bank Transfer,Online
+1188,28-05-2023,David,South,66346.58,8,Furniture,5982.06,9048.8,Returning,0.08,UPI,Online
+8765,09-06-2023,Neha,South,23279.11,3,Accessories,5563.22,8912.75,Returning,0.13,Cash,Retail
+3865,15-04-2023,Arjun,East,4397.57,2,Food,1638.27,2258.07,New,0.03,Cash,Retail
+7941,05-10-2023,Neha,North,6882.98,8,Clothing,816.16,1003.36,New,0.14,UPI,Retail
+8921,24-01-2023,Neha,West,24384.73,5,Furniture,4424.08,5891.51,New,0.17,Bank Transfer,Online
+7402,14-05-2023,Riya,North,20811.57,8,Clothing,1793.27,2886.84,Returning,0.1,Bank Transfer,Online
+1856,02-04-2023,Arjun,East,27792.03,2,Electronics,11154.65,14932.54,New,0.07,Cash,Retail
+6015,21-08-2023,Neha,South,21451.43,3,Furniture,6192.88,8474.4,Returning,0.16,UPI,Retail
+5009,23-04-2023,David,South,9662.86,2,Accessories,3957.8,5829.5,Returning,0.17,Cash,Retail
+4523,26-03-2023,Amit,North,1648.16,4,Food,335.96,452.96,New,0.09,Credit Card,Retail
+1438,25-04-2023,Riya,North,13240.77,2,Accessories,5296.68,8017.42,New,0.17,Cash,Online
+6169,17-08-2023,David,East,98658.76,7,Furniture,11580.19,14360.83,Returning,0.02,Credit Card,Online
+9576,03-09-2023,Arjun,East,225541.0,7,Furniture,24697.98,38631.3,Returning,0.17,Bank Transfer,Online
+1014,28-11-2023,Arjun,East,44449.66,8,Accessories,4339.58,6222.01,New,0.11,Credit Card,Retail
+9483,17-11-2023,David,East,38917.87,4,Electronics,6776.96,10422.85,Returning,0.07,Credit Card,Online
+3635,25-07-2023,Amit,South,225981.14,5,Electronics,40695.47,53402.18,Returning,0.15,Bank Transfer,Online
+3134,18-01-2023,Arjun,West,8092.77,3,Accessories,1918.35,3042.61,New,0.11,Cash,Retail
+5645,27-07-2023,Neha,West,19419.24,7,Clothing,2357.68,3332.0,Returning,0.17,Bank Transfer,Online
+2492,16-04-2023,Neha,North,226944.83,6,Electronics,31243.15,43520.59,New,0.13,Cash,Online
+5082,21-11-2023,Arjun,West,41027.56,2,Furniture,17211.58,24351.32,Returning,0.16,Bank Transfer,Retail
+5793,11-08-2023,Neha,East,29510.49,8,Accessories,3476.94,4271.76,New,0.14,Cash,Retail
+2328,14-10-2023,Neha,North,70779.17,2,Electronics,28215.61,40840.4,Returning,0.13,Cash,Online
+9720,10-04-2023,Arjun,North,122774.84,4,Electronics,26977.03,36432.65,Returning,0.16,Cash,Retail
+6231,14-08-2023,Neha,South,998.11,1,Accessories,793.45,1068.76,New,0.07,Bank Transfer,Retail
+3767,11-09-2023,Amit,North,21210.36,8,Clothing,1762.8,2679.45,New,0.01,Cash,Online
+2055,25-06-2023,Arjun,West,8412.88,2,Accessories,3022.47,4741.92,New,0.11,UPI,Retail
+9208,17-12-2023,Arjun,South,29348.86,8,Clothing,3028.87,4096.04,New,0.1,Cash,Online
+6624,14-09-2023,Riya,South,1105.72,1,Accessories,788.2,1230.6,New,0.1,Bank Transfer,Online
+6457,23-03-2023,David,South,128157.58,6,Furniture,17952.17,22460.42,Returning,0.05,Cash,Online
+2811,17-07-2023,Riya,East,12761.66,2,Accessories,5078.86,6530.45,Returning,0.02,Cash,Retail
+6918,09-09-2023,Amit,South,4118.76,3,Clothing,1179.15,1628.67,New,0.16,UPI,Online
+6894,11-06-2023,Neha,East,41376.79,7,Accessories,4323.76,6510.07,New,0.09,Credit Card,Online
+9285,18-07-2023,Riya,North,24682.29,8,Accessories,2257.17,3531.13,New,0.13,Cash,Online
+5796,15-02-2023,Amit,South,7625.94,6,Food,1031.31,1313.64,New,0.03,Bank Transfer,Online
+2055,24-05-2023,Amit,North,19444.97,8,Food,2097.2,2558.27,New,0.05,Credit Card,Online
+7439,31-07-2023,Arjun,North,2303.41,3,Food,626.63,772.99,Returning,0.01,Credit Card,Online
+4566,30-04-2023,Arjun,South,14234.37,6,Food,1710.56,2415.82,Returning,0.02,Bank Transfer,Retail
+3257,27-09-2023,Arjun,South,10926.74,2,Clothing,4575.23,5582.88,Returning,0.02,Cash,Online
+1547,04-07-2023,Neha,North,13333.74,3,Clothing,3052.33,4604.02,Returning,0.03,UPI,Online
+6188,01-07-2023,David,West,110449.54,3,Electronics,24193.92,37150.35,New,0.01,Bank Transfer,Retail
+3227,02-08-2023,Neha,South,132830.43,5,Furniture,20440.8,31127.55,Returning,0.15,Cash,Retail
+7790,17-08-2023,Arjun,North,64350.17,8,Furniture,5784.45,9261.54,Returning,0.13,Credit Card,Online
+9284,07-02-2023,Arjun,South,129179.71,8,Electronics,13324.56,18995.6,New,0.15,UPI,Online
+5415,11-05-2023,Riya,North,27007.61,4,Electronics,5262.22,8088.73,New,0.17,Cash,Retail
+6345,18-10-2023,David,West,96319.77,2,Electronics,33419.05,51426.83,Returning,0.06,Credit Card,Retail
+8271,24-05-2023,David,East,11472.72,4,Clothing,2607.88,3213.92,New,0.11,Cash,Online
+3189,28-03-2023,Arjun,South,6680.38,6,Food,1025.5,1293.83,Returning,0.14,Credit Card,Retail
+5923,25-04-2023,Amit,West,664.25,1,Accessories,566.59,739.41,Returning,0.1,Credit Card,Online
+9103,12-03-2023,Amit,East,2717.86,1,Food,1898.61,2877.29,Returning,0.06,Cash,Retail
+9651,27-02-2023,David,West,4167.44,2,Accessories,1674.94,2137.19,New,0.03,UPI,Retail
+2875,19-01-2023,Riya,North,153793.81,3,Electronics,36387.25,52927.52,New,0.03,Cash,Retail
+1072,01-12-2023,David,South,59050.96,1,Electronics,42548.93,59053.17,Returning,0.0,UPI,Online
+5061,09-11-2023,Riya,West,68319.35,6,Electronics,9153.65,13807.26,New,0.18,Bank Transfer,Retail
+3453,14-11-2023,Riya,South,4710.83,1,Clothing,3252.7,4817.21,New,0.02,UPI,Online
+8422,23-08-2023,David,East,9604.34,5,Food,1672.83,2130.98,New,0.1,Credit Card,Retail
+1301,15-04-2023,Arjun,North,9745.75,5,Clothing,1660.3,2128.5,New,0.08,Bank Transfer,Online
+2058,28-12-2023,David,North,28532.16,5,Clothing,4577.78,5756.89,Returning,0.01,Cash,Retail
+2645,29-09-2023,Arjun,South,3430.69,1,Accessories,2982.0,4181.06,New,0.18,Credit Card,Retail
+7682,19-08-2023,Neha,West,2424.62,6,Food,380.12,466.68,Returning,0.13,Bank Transfer,Online
+5995,05-01-2023,Amit,South,16344.37,8,Clothing,1831.71,2421.3,Returning,0.16,UPI,Online
+8931,11-08-2023,Neha,South,9033.57,7,Food,1037.49,1290.78,New,0.0,UPI,Online
+3594,17-04-2023,Amit,East,46384.82,2,Furniture,18981.47,28203.28,New,0.18,Cash,Retail
+5036,06-12-2023,David,West,6974.92,1,Furniture,5653.74,8331.12,New,0.16,Bank Transfer,Retail
+3714,10-08-2023,Riya,North,19387.5,4,Clothing,4652.61,5861.51,New,0.17,UPI,Retail
+9621,03-05-2023,Neha,East,109547.14,6,Furniture,15543.4,21575.03,Returning,0.15,Cash,Retail
+5260,15-12-2023,Neha,West,3661.79,3,Food,894.16,1373.08,Returning,0.11,UPI,Retail
+1124,19-01-2023,David,North,251324.94,6,Electronics,33977.77,46678.52,Returning,0.1,Bank Transfer,Online
+5248,30-01-2023,Arjun,South,621.14,1,Food,521.97,695.84,Returning,0.11,Cash,Online
+3979,31-01-2023,Arjun,North,17103.88,3,Clothing,4358.75,6684.02,Returning,0.15,UPI,Retail
+4507,24-09-2023,Neha,South,8035.45,2,Clothing,2647.39,4067.0,Returning,0.01,Bank Transfer,Online
+6734,20-01-2023,Arjun,West,253111.59,7,Electronics,29439.82,38361.12,Returning,0.06,Cash,Retail
+2478,20-05-2023,Riya,East,146660.09,5,Furniture,24337.15,33333.76,Returning,0.12,Cash,Retail
+6415,24-07-2023,Arjun,South,336485.6,6,Electronics,40732.09,56942.82,New,0.02,UPI,Online
+1295,09-02-2023,Riya,South,3175.1,6,Accessories,387.21,575.9,Returning,0.08,Credit Card,Online
+1703,02-06-2023,Amit,North,178997.8,6,Electronics,21785.13,31708.04,Returning,0.06,Bank Transfer,Online
+6851,02-03-2023,Riya,East,107448.45,4,Electronics,22163.2,30673.77,Returning,0.12,Credit Card,Retail
+1204,04-11-2023,Neha,South,6358.22,1,Accessories,5169.12,7549.85,Returning,0.16,Credit Card,Online
+6063,10-06-2023,Arjun,North,8252.57,4,Clothing,1883.79,2320.21,Returning,0.11,Bank Transfer,Online
+2034,11-08-2023,Amit,North,32416.31,6,Accessories,4187.03,6294.93,Returning,0.14,Cash,Online
+4819,25-03-2023,Arjun,South,12708.59,2,Accessories,5692.03,7320.18,New,0.13,UPI,Retail
+5695,27-01-2023,Neha,West,44083.13,3,Furniture,12733.45,15609.04,New,0.06,Bank Transfer,Retail
+3523,16-08-2023,Neha,South,5489.31,1,Clothing,3821.76,5690.84,New,0.04,Bank Transfer,Online
+5860,11-09-2023,Neha,West,321075.65,8,Electronics,33614.21,47456.43,New,0.15,Credit Card,Retail
+9197,04-09-2023,Neha,West,150854.96,6,Electronics,16280.41,25702.99,New,0.02,Cash,Retail
+4896,28-12-2023,Neha,West,4623.02,2,Clothing,1665.09,2636.61,Returning,0.12,Bank Transfer,Retail
+3501,06-08-2023,Riya,North,808.52,4,Food,170.04,238.43,New,0.15,UPI,Online
+5067,03-02-2023,Arjun,South,48319.3,4,Electronics,10221.04,12488.13,Returning,0.03,UPI,Online
+7413,30-01-2023,Riya,West,5960.39,2,Accessories,2226.65,3447.34,Returning,0.14,Cash,Online
+5422,10-11-2023,Amit,North,1665.51,1,Food,1407.46,1833.38,New,0.09,Credit Card,Online
+6880,29-03-2023,Arjun,East,38024.64,8,Clothing,3339.32,5011.17,Returning,0.05,Credit Card,Online
+2929,08-10-2023,Neha,East,14509.47,5,Clothing,2693.56,3482.79,Returning,0.17,Cash,Online
+1974,18-05-2023,Neha,West,11772.2,6,Accessories,1307.52,2029.52,Returning,0.03,Cash,Online
+4848,23-06-2023,Neha,East,2241.45,1,Food,1515.24,2304.26,Returning,0.03,UPI,Online
+2294,05-11-2023,Arjun,South,1794.33,1,Food,1469.24,2003.99,New,0.1,Cash,Online
+3404,24-06-2023,Riya,West,7910.59,4,Food,1865.28,2330.34,New,0.15,UPI,Online
+5347,23-12-2023,Riya,North,75541.27,2,Electronics,32392.74,39977.88,New,0.06,Cash,Online
+7308,17-04-2023,David,East,29333.27,7,Accessories,3049.77,4578.39,Returning,0.08,Credit Card,Online
+3678,20-05-2023,Amit,South,47182.44,4,Electronics,8238.22,13207.78,Returning,0.11,Bank Transfer,Retail
+9141,30-11-2023,Riya,East,1213.52,1,Food,811.51,1231.85,Returning,0.01,Credit Card,Retail
+3361,01-11-2023,David,North,49172.19,1,Electronics,38128.32,52455.1,Returning,0.06,UPI,Online
+8679,01-08-2023,David,West,2653.99,1,Clothing,2186.84,2823.29,New,0.06,Bank Transfer,Online
+1540,21-12-2023,Neha,North,1694.42,2,Food,727.07,975.79,New,0.13,Bank Transfer,Retail
+6394,08-10-2023,David,East,97340.84,3,Furniture,23893.04,35407.35,Returning,0.08,UPI,Retail
+9934,25-07-2023,Amit,West,3526.97,1,Accessories,2620.93,4025.91,New,0.12,UPI,Retail
+7154,13-06-2023,David,West,72794.22,3,Electronics,18968.43,26681.88,Returning,0.09,UPI,Retail
+3389,23-10-2023,Arjun,West,13329.83,8,Clothing,1474.73,1938.18,New,0.14,Bank Transfer,Retail
+4824,04-10-2023,Riya,North,128426.59,4,Furniture,23527.77,34587.84,New,0.07,Bank Transfer,Retail
+7294,13-03-2023,David,East,4537.12,8,Food,461.13,680.89,New,0.17,Cash,Retail
+6435,26-02-2023,Riya,South,6439.23,3,Clothing,1735.11,2158.66,New,0.01,Cash,Retail
+2073,27-01-2023,Amit,East,10715.06,8,Accessories,1143.87,1564.75,New,0.14,UPI,Retail
+1928,17-01-2023,Riya,West,71735.32,4,Furniture,15951.6,20180.06,New,0.11,Bank Transfer,Online
+5395,19-08-2023,Amit,East,7973.35,4,Food,1425.35,2216.78,Returning,0.1,UPI,Retail
+6032,17-01-2023,Amit,North,4847.52,7,Food,532.18,797.94,Returning,0.13,Credit Card,Online
+4535,14-03-2023,Amit,South,32813.38,6,Accessories,4056.62,6148.23,Returning,0.11,UPI,Online
+2401,29-10-2023,Amit,East,40500.56,1,Electronics,28083.22,44999.38,New,0.1,Bank Transfer,Online
+4410,03-10-2023,Amit,South,9383.1,8,Food,922.45,1423.79,New,0.18,Bank Transfer,Retail
+1756,18-03-2023,Amit,East,21475.66,3,Accessories,5852.84,7201.77,New,0.01,Credit Card,Online
+8487,14-10-2023,Arjun,East,3166.35,5,Accessories,530.65,742.82,Returning,0.15,Cash,Online
+8938,31-05-2023,Neha,South,16409.57,8,Food,1626.16,2205.12,New,0.07,Credit Card,Online
+4540,22-06-2023,Riya,West,23143.94,1,Electronics,16142.77,25540.98,New,0.09,Cash,Retail
+2806,13-01-2023,Amit,South,32124.41,8,Clothing,3270.13,4515.57,New,0.11,Cash,Retail
+3992,27-01-2023,Riya,West,88617.32,3,Furniture,22126.03,32821.53,Returning,0.1,Cash,Retail
+9444,21-02-2023,Neha,West,20110.59,6,Accessories,2193.35,3387.58,Returning,0.01,Cash,Retail
+2984,01-09-2023,Riya,North,144457.96,6,Furniture,17366.61,24965.92,Returning,0.04,UPI,Online
+1030,02-08-2023,Arjun,West,3493.27,2,Clothing,1613.01,1980.93,New,0.12,Bank Transfer,Retail
+9660,30-03-2023,Riya,North,66343.33,3,Furniture,15854.47,24062.18,New,0.08,Bank Transfer,Retail
+3210,08-07-2023,Arjun,East,118903.77,7,Furniture,11942.32,18577.48,New,0.09,UPI,Retail
+4301,12-08-2023,Amit,South,56468.74,3,Electronics,15090.7,20539.15,New,0.08,Bank Transfer,Retail
+1124,29-03-2023,Amit,South,207217.33,8,Furniture,19236.79,27117.45,Returning,0.04,Cash,Online
+6895,01-08-2023,David,South,122133.82,4,Furniture,24312.54,31302.43,Returning,0.02,UPI,Online
+9206,25-07-2023,Arjun,East,28657.8,5,Accessories,5253.99,6859.57,Returning,0.16,Cash,Retail
+6575,25-06-2023,David,East,7329.49,5,Food,1143.72,1568.4,Returning,0.07,Cash,Online
+6510,15-01-2023,Amit,West,31919.5,6,Clothing,3424.96,5469.22,Returning,0.03,Cash,Retail
+3969,21-08-2023,Riya,West,1487.79,2,Food,622.39,763.63,New,0.03,Credit Card,Retail
+6831,25-03-2023,Arjun,West,3339.12,4,Food,648.72,906.37,Returning,0.08,Bank Transfer,Online
+7135,06-11-2023,Riya,South,11431.51,1,Electronics,9766.54,12588.53,New,0.09,UPI,Retail
+3596,18-06-2023,Riya,North,29106.93,5,Furniture,4830.65,6543.17,New,0.11,Credit Card,Retail
+3884,29-06-2023,Arjun,East,129345.05,8,Furniture,12365.51,17759.45,Returning,0.09,Cash,Retail
+9091,01-11-2023,Riya,West,88708.82,4,Furniture,18303.3,27038.0,New,0.18,Cash,Retail
+7715,06-10-2023,David,North,122077.18,6,Electronics,16530.71,21051.94,New,0.03,Credit Card,Retail
+1241,27-08-2023,Arjun,West,10182.05,2,Accessories,3972.79,5215.66,Returning,0.02,Cash,Retail
+2085,29-12-2023,Riya,North,20699.0,8,Food,1893.44,2723.26,New,0.05,Bank Transfer,Online
+2044,18-07-2023,Arjun,West,4421.04,3,Accessories,1106.54,1740.89,Returning,0.15,Bank Transfer,Online
+7707,15-02-2023,Riya,West,75715.05,3,Electronics,17040.85,27438.28,Returning,0.08,Credit Card,Online
+5829,26-03-2023,David,North,54064.56,8,Accessories,5690.24,7896.73,Returning,0.14,UPI,Retail
+6105,04-11-2023,Arjun,South,3158.59,3,Food,784.99,1246.89,New,0.16,Credit Card,Retail
+8879,19-02-2023,David,North,20209.16,4,Clothing,4010.01,5381.19,Returning,0.06,Cash,Retail
+3080,18-04-2023,Riya,South,19115.73,5,Clothing,2871.0,4563.16,Returning,0.16,Cash,Online
+8201,30-05-2023,Neha,South,50945.94,2,Electronics,20431.75,27668.31,Returning,0.08,Cash,Online
+3004,20-11-2023,David,East,8277.59,1,Accessories,6193.29,8587.31,Returning,0.04,UPI,Online
+7042,24-02-2023,Amit,South,27524.21,4,Furniture,6042.36,7453.31,Returning,0.08,UPI,Retail
+8811,03-05-2023,Riya,West,394623.38,8,Electronics,37635.85,50483.39,Returning,0.02,Cash,Retail
+5391,17-04-2023,Neha,West,81722.47,4,Electronics,15365.93,21538.85,Returning,0.05,Bank Transfer,Retail
+4237,08-05-2023,David,East,33646.64,6,Accessories,4045.42,6150.06,New,0.09,Credit Card,Retail
+3270,12-10-2023,Riya,South,12745.28,6,Clothing,1570.75,2179.07,New,0.03,Credit Card,Retail
+1598,12-08-2023,Arjun,West,291383.72,7,Electronics,38791.12,48069.14,Returning,0.13,Credit Card,Online
+6657,12-12-2023,Arjun,East,232765.47,8,Furniture,19940.86,30359.48,New,0.04,Bank Transfer,Online
+9463,12-08-2023,Arjun,North,4878.58,4,Food,1056.11,1399.67,New,0.13,Credit Card,Online
+9988,14-08-2023,Arjun,West,173636.73,8,Electronics,15612.5,22897.75,Returning,0.05,Bank Transfer,Retail
+6636,26-06-2023,Riya,West,9426.31,7,Food,1172.51,1574.93,Returning,0.14,Cash,Retail
+2947,28-09-2023,Arjun,East,18019.04,2,Furniture,8509.21,10529.79,New,0.14,Bank Transfer,Online
+6362,06-01-2023,Arjun,West,12673.26,5,Accessories,2002.42,2860.06,New,0.11,Cash,Online
+3899,16-11-2023,Neha,East,7861.17,1,Furniture,6489.73,8731.91,New,0.1,UPI,Retail
+7255,17-01-2023,Arjun,North,20539.25,1,Furniture,17443.02,24893.05,Returning,0.17,Credit Card,Retail
+8287,05-05-2023,Amit,North,324960.21,8,Electronics,34355.64,43525.6,Returning,0.07,Cash,Online
+9427,15-09-2023,David,West,73916.49,5,Electronics,9535.99,14939.74,New,0.01,Bank Transfer,Retail
+1963,20-11-2023,Arjun,West,6103.72,8,Food,677.74,913.01,Returning,0.16,Bank Transfer,Online
+3604,29-11-2023,Neha,East,12750.11,1,Furniture,10214.58,15389.86,New,0.17,Credit Card,Online
+4365,03-05-2023,David,West,5004.43,1,Accessories,3712.57,5034.15,New,0.01,Bank Transfer,Online
+4501,22-06-2023,Neha,East,239594.37,7,Furniture,28495.51,39638.48,New,0.14,Cash,Online
+5702,20-08-2023,Neha,North,114296.91,3,Electronics,28931.44,41911.52,New,0.09,Bank Transfer,Online
+5183,07-09-2023,Neha,South,7149.2,8,Accessories,615.84,951.87,New,0.06,Credit Card,Online
+5960,06-08-2023,David,South,245149.11,6,Electronics,37034.06,46953.54,Returning,0.13,UPI,Online
+6042,09-09-2023,Arjun,North,10059.57,4,Food,1965.26,2528.61,Returning,0.01,Cash,Retail
+8293,05-02-2023,Neha,East,36278.84,6,Accessories,4590.02,6156.29,New,0.02,Credit Card,Retail
+9181,22-12-2023,Riya,South,94771.02,3,Furniture,23747.0,37623.97,Returning,0.16,UPI,Retail
+6850,20-06-2023,Amit,North,9255.65,4,Food,1834.56,2741.8,Returning,0.16,Bank Transfer,Retail
+6460,25-08-2023,Riya,West,311205.95,7,Electronics,34072.21,48878.63,New,0.09,Bank Transfer,Online
+9596,06-07-2023,Neha,North,38049.32,8,Furniture,4210.06,5412.59,New,0.12,UPI,Online
+9289,11-05-2023,David,North,19340.88,2,Furniture,7846.95,11625.5,New,0.17,Bank Transfer,Online
+8537,07-10-2023,Riya,North,218268.84,8,Furniture,23669.42,33035.48,New,0.17,Bank Transfer,Online
+2516,06-10-2023,Arjun,East,22628.2,2,Electronics,9466.7,11760.81,Returning,0.04,Cash,Online
+6255,05-05-2023,Arjun,West,34779.77,8,Accessories,2873.21,4493.71,Returning,0.03,UPI,Online
+9670,30-09-2023,Neha,North,16974.15,8,Clothing,1488.77,2240.77,New,0.05,Cash,Retail
+9394,08-07-2023,Neha,North,1001.53,1,Clothing,799.09,1011.96,Returning,0.01,UPI,Online
+2466,15-10-2023,David,South,17766.8,6,Clothing,2932.49,3602.45,Returning,0.18,Bank Transfer,Online
+2827,31-03-2023,Amit,South,1176.1,8,Food,127.74,175.06,New,0.16,Bank Transfer,Retail
+6590,23-05-2023,Arjun,West,79393.03,3,Furniture,20772.3,27797.73,Returning,0.05,Credit Card,Retail
+6061,29-12-2023,Arjun,East,11411.13,2,Clothing,3817.66,5862.0,New,0.03,UPI,Online
+9087,16-06-2023,Neha,West,261878.09,8,Electronics,30907.26,38818.0,New,0.16,UPI,Online
+6673,27-12-2023,Amit,East,115658.26,5,Furniture,19229.83,27111.83,Returning,0.15,UPI,Online
+3068,25-12-2023,Amit,South,8138.77,6,Food,1127.25,1637.1,Returning,0.17,UPI,Retail
+8322,06-07-2023,Riya,West,52557.4,2,Furniture,19445.56,30442.68,Returning,0.14,Cash,Online
+2973,18-07-2023,David,West,12053.38,6,Accessories,1520.27,2217.19,Returning,0.09,Bank Transfer,Online
+5955,21-03-2023,Arjun,West,37164.36,3,Furniture,9522.95,12617.76,New,0.02,UPI,Online
+3377,06-03-2023,Amit,South,208833.8,7,Furniture,21594.32,30471.73,Returning,0.02,Credit Card,Online
+8410,11-10-2023,Arjun,East,20598.21,2,Electronics,8121.06,10366.56,New,0.01,Bank Transfer,Retail
+8015,27-08-2023,Amit,West,37138.06,6,Furniture,5091.6,7155.09,New,0.13,UPI,Retail
+6392,07-08-2023,David,North,4897.86,3,Food,1125.61,1676.88,Returning,0.03,Cash,Retail
+9906,31-10-2023,Arjun,East,20740.16,4,Accessories,3907.62,5392.74,Returning,0.04,UPI,Online
+8888,14-04-2023,David,North,5535.82,1,Accessories,5134.8,6404.85,Returning,0.14,Credit Card,Retail
+2662,06-03-2023,Amit,North,148985.43,6,Furniture,21867.24,29447.31,New,0.16,Cash,Retail
+2168,02-03-2023,Neha,West,8476.3,1,Electronics,6503.89,9806.56,New,0.14,UPI,Retail
+1049,12-05-2023,David,East,17879.73,5,Accessories,2743.91,4094.26,Returning,0.13,UPI,Retail
+3910,10-02-2023,Riya,South,120254.15,7,Furniture,13967.0,17700.84,New,0.03,UPI,Online
+5078,05-10-2023,David,South,97869.28,2,Electronics,43474.89,55044.32,Returning,0.11,Bank Transfer,Online
+2884,09-11-2023,David,East,16190.64,6,Food,2303.17,2839.94,New,0.05,Cash,Retail
+7244,09-05-2023,Amit,North,5426.3,5,Food,1046.1,1286.19,New,0.16,UPI,Retail
+3214,10-01-2023,Neha,West,165080.16,7,Furniture,15830.34,25425.51,Returning,0.07,UPI,Online
+4721,21-11-2023,David,West,15348.96,3,Clothing,3631.09,5699.6,Returning,0.1,UPI,Online
+2274,14-01-2023,David,East,218850.01,6,Electronics,29391.9,43996.24,Returning,0.17,Credit Card,Retail
+4362,15-02-2023,Riya,West,240851.9,7,Electronics,33005.99,41241.35,Returning,0.17,Credit Card,Online
+5725,27-02-2023,Riya,North,1269.41,7,Food,176.07,219.33,New,0.17,Cash,Online
+3342,04-08-2023,Arjun,North,14200.86,2,Accessories,6172.41,8485.62,New,0.16,Bank Transfer,Retail
+5678,02-09-2023,Riya,West,87851.03,8,Furniture,9469.35,11615.07,New,0.05,Cash,Online
+5990,12-02-2023,Amit,East,6848.27,3,Food,1716.47,2620.33,Returning,0.13,UPI,Retail
+1373,11-04-2023,Arjun,West,128261.08,4,Furniture,26299.22,35066.17,New,0.09,Credit Card,Online
+2465,19-09-2023,Arjun,West,188905.57,6,Furniture,23524.34,34525.82,New,0.09,UPI,Online
+6419,26-06-2023,Amit,West,8657.47,7,Clothing,911.72,1354.08,Returning,0.09,Bank Transfer,Online
+4231,02-03-2023,Amit,South,11491.42,2,Accessories,4976.49,6634.61,New,0.13,Bank Transfer,Online
+5268,10-01-2023,Neha,North,29707.12,1,Furniture,25574.52,36065.68,New,0.18,Cash,Retail
+5070,30-01-2023,Riya,North,18163.34,7,Food,1838.84,2782.05,New,0.07,Bank Transfer,Retail
+9691,15-09-2023,Riya,South,33344.61,8,Clothing,3195.72,4509.31,New,0.08,Cash,Retail
+8044,06-04-2023,Neha,South,29424.2,4,Furniture,6094.35,7782.91,New,0.05,UPI,Retail
+3593,29-03-2023,Arjun,West,12285.13,8,Clothing,1068.38,1548.87,New,0.01,Credit Card,Retail
+1763,25-11-2023,Neha,North,25399.2,1,Furniture,19927.21,29194.1,Returning,0.13,Bank Transfer,Retail
+4458,29-05-2023,Amit,West,21144.66,4,Accessories,4532.14,6003.71,Returning,0.12,Credit Card,Retail
+9771,13-09-2023,Neha,South,2116.25,6,Food,283.06,419.28,Returning,0.16,Bank Transfer,Retail
+5492,08-03-2023,David,South,51332.67,5,Electronics,9656.78,12084.92,Returning,0.15,Bank Transfer,Retail
+5376,23-06-2023,Riya,West,7561.45,7,Food,767.57,1137.07,Returning,0.05,Bank Transfer,Online
+8515,25-03-2023,Riya,North,188113.55,4,Electronics,35469.23,54799.41,Returning,0.14,Cash,Online
+4443,30-04-2023,Arjun,North,89988.45,4,Furniture,17804.54,25389.68,Returning,0.11,Credit Card,Retail
+8059,09-10-2023,David,North,235278.78,5,Electronics,42710.93,54065.64,New,0.13,UPI,Retail
+7840,31-03-2023,Neha,East,4158.66,2,Food,1448.26,2171.38,Returning,0.04,Bank Transfer,Retail
+5846,16-07-2023,Arjun,East,15606.39,6,Clothing,2321.55,2870.01,Returning,0.09,Bank Transfer,Retail
+7954,14-01-2023,Riya,East,55909.86,3,Furniture,13077.77,20992.35,New,0.11,Credit Card,Retail
+2312,18-02-2023,Amit,North,3620.47,1,Clothing,3127.84,4145.23,Returning,0.13,UPI,Online
+2904,20-04-2023,Arjun,East,15865.38,4,Clothing,3188.61,4021.16,Returning,0.01,Cash,Online
+7101,14-11-2023,Riya,East,1834.47,1,Clothing,1274.85,1983.71,New,0.08,UPI,Retail
+2289,17-10-2023,Arjun,South,11729.74,3,Clothing,2683.13,4143.63,Returning,0.06,Bank Transfer,Retail
+8340,21-11-2023,Riya,South,1671.02,1,Food,1272.23,1918.64,New,0.13,Credit Card,Online
+8263,02-03-2023,David,East,73243.86,7,Furniture,8093.84,11084.86,Returning,0.06,Credit Card,Online
+1882,21-06-2023,Arjun,North,47486.68,6,Electronics,6656.25,9264.01,Returning,0.15,Bank Transfer,Retail
+3023,16-09-2023,Arjun,West,52276.58,1,Electronics,40127.08,57649.31,New,0.09,Credit Card,Online
+3084,05-08-2023,Arjun,East,15176.57,2,Accessories,5892.16,8471.79,Returning,0.1,Credit Card,Retail
+9375,01-05-2023,David,North,3760.99,3,Food,1018.1,1259.73,Returning,0.0,UPI,Online
+7005,09-05-2023,Amit,West,65594.87,5,Furniture,10583.72,14670.99,Returning,0.11,UPI,Online
+5610,18-12-2023,Arjun,West,34356.8,7,Clothing,3773.5,5542.55,Returning,0.11,Bank Transfer,Retail
+4597,07-11-2023,Arjun,North,32255.62,6,Accessories,5086.98,6275.27,New,0.14,UPI,Online
+3008,13-10-2023,David,North,3194.82,1,Clothing,2952.44,3832.74,New,0.17,UPI,Retail
+6245,11-03-2023,Arjun,South,8946.22,2,Clothing,3646.09,4552.94,New,0.02,Bank Transfer,Online
+2432,24-05-2023,Riya,East,23878.7,4,Clothing,4401.93,6944.38,Returning,0.14,UPI,Retail
+1797,22-06-2023,Neha,West,152214.68,3,Electronics,44152.2,58462.78,New,0.13,Bank Transfer,Online
+3998,03-11-2023,Amit,West,33628.31,5,Furniture,5981.96,7545.66,New,0.11,UPI,Retail
+1554,26-06-2023,Neha,East,4114.3,3,Food,1171.99,1620.74,New,0.15,Credit Card,Retail
+3130,15-01-2023,David,South,951.18,1,Food,714.93,1032.59,New,0.08,Bank Transfer,Retail
+2908,15-01-2023,Neha,South,36327.34,6,Clothing,5381.99,6583.54,Returning,0.08,Credit Card,Retail
+5683,24-09-2023,Amit,East,44487.73,6,Accessories,6513.48,8562.41,Returning,0.13,Credit Card,Retail
+1558,26-04-2023,Neha,South,238268.13,8,Furniture,20891.37,31237.84,New,0.05,Cash,Retail
+5284,15-06-2023,David,South,34001.91,7,Accessories,3598.67,5446.48,Returning,0.11,UPI,Retail
+8508,19-07-2023,Riya,East,81959.36,3,Electronics,18298.06,27954.81,Returning,0.02,Cash,Retail
+2216,20-12-2023,Riya,South,5605.24,2,Accessories,2005.8,3057.65,New,0.08,UPI,Retail
+1651,31-05-2023,Arjun,West,7505.27,8,Accessories,749.27,1042.02,Returning,0.1,Bank Transfer,Retail
+3577,24-03-2023,Arjun,West,48118.15,2,Electronics,19680.31,27581.86,Returning,0.13,Cash,Online
+1844,04-12-2023,Neha,West,17914.27,3,Accessories,5289.46,6631.92,New,0.1,Cash,Online
+9739,14-03-2023,Amit,North,94536.04,3,Furniture,23544.66,32104.2,New,0.02,UPI,Online
+8971,03-02-2023,Riya,South,144731.8,7,Electronics,14491.18,21844.65,New,0.05,Cash,Online
+3959,11-06-2023,Arjun,East,89770.68,4,Electronics,16751.02,22615.68,Returning,0.01,Bank Transfer,Retail
+7034,15-05-2023,Arjun,South,30263.17,7,Accessories,3745.89,5034.54,Returning,0.14,Bank Transfer,Retail
+9929,19-01-2023,Riya,West,10439.35,6,Food,1348.2,1752.28,New,0.01,Bank Transfer,Retail
+2452,16-06-2023,Arjun,South,27786.36,5,Clothing,4183.15,6410.41,New,0.13,Cash,Retail
+1969,16-03-2023,Arjun,North,375217.71,8,Electronics,32671.44,50751.32,Returning,0.08,Cash,Online
+5414,23-12-2023,David,East,49116.17,6,Accessories,6796.62,8530.59,Returning,0.04,Cash,Retail
+6982,15-10-2023,David,North,4789.6,2,Accessories,1964.69,2779.71,New,0.14,UPI,Retail
+1341,19-12-2023,Arjun,West,13198.58,6,Food,1814.59,2643.18,New,0.17,Credit Card,Online
+1569,29-01-2023,Neha,North,16203.98,2,Accessories,5742.74,8891.5,New,0.09,Cash,Online
+6402,15-10-2023,Neha,East,7740.04,1,Accessories,5738.18,8696.76,New,0.11,Credit Card,Retail
+3514,26-05-2023,Riya,East,6762.53,1,Clothing,5557.98,6871.57,New,0.02,Bank Transfer,Retail
+6832,16-11-2023,Arjun,West,280305.32,8,Furniture,31945.24,39316.06,Returning,0.11,UPI,Retail
+8596,21-05-2023,Riya,East,14503.18,6,Clothing,2373.06,2899.48,Returning,0.17,Credit Card,Online
+8794,08-03-2023,Riya,East,34074.78,6,Accessories,4983.26,6293.21,Returning,0.1,UPI,Retail
+8592,09-08-2023,David,South,7731.33,2,Clothing,3100.52,4433.11,Returning,0.13,Bank Transfer,Online
+3243,11-05-2023,Neha,South,13359.15,3,Accessories,3684.69,5224.9,New,0.15,UPI,Retail
+1827,02-07-2023,David,West,17448.09,4,Clothing,3579.24,5018.47,Returning,0.13,Cash,Online
+6935,17-06-2023,Amit,East,66353.0,3,Electronics,17309.61,23769.48,New,0.07,UPI,Online
+5307,03-05-2023,Riya,North,3232.49,5,Food,568.84,761.16,Returning,0.15,Bank Transfer,Online
+1922,22-04-2023,Riya,North,3418.1,7,Accessories,415.46,544.57,Returning,0.1,Cash,Retail
+1032,08-10-2023,David,South,158908.71,3,Electronics,35364.24,53260.43,New,0.01,UPI,Retail
+2309,08-04-2023,Riya,North,7711.75,4,Clothing,1546.06,1960.28,New,0.02,UPI,Online

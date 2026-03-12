@@ -1,0 +1,100 @@
+{
+  "options": [
+    {
+      "id": "opt_1",
+      "type": "INSIGHT",
+      "title": "Analyze the trend of revenue over different months to identi",
+      "reason": "Analyze the trend of revenue over different months to identify growth patterns or seasonal variations.",
+      "required_metrics": [
+        "revenue",
+        "month"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "opt_2",
+      "type": "INSIGHT",
+      "title": "Examine how COGS changes in relation to revenue and gross pr",
+      "reason": "Examine how COGS changes in relation to revenue and gross profit over time to understand cost efficiency.",
+      "required_metrics": [
+        "cogs",
+        "gross_profit",
+        "revenue",
+        "month"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "opt_3",
+      "type": "INSIGHT",
+      "title": "Investigate the distribution of operating expenses across di",
+      "reason": "Investigate the distribution of operating expenses across different categories and their impact on net profit over time.",
+      "required_metrics": [
+        "operating_expenses",
+        "net_profit",
+        "month"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "opt_4",
+      "type": "INSIGHT",
+      "title": "Analyze the total amount spent in each expense category to i",
+      "reason": "Analyze the total amount spent in each expense category to identify areas of high expenditure and potential cost-saving opportunities.",
+      "required_metrics": [
+        "amount",
+        "expense_category"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "opt_5",
+      "type": "INSIGHT",
+      "title": "Explore sales performance across different product categorie",
+      "reason": "Explore sales performance across different product categories to determine which products are driving revenue growth.",
+      "required_metrics": [
+        "sales_amount",
+        "product_category"
+      ],
+      "confidence": "MEDIUM"
+    },
+    {
+      "id": "opt_6",
+      "type": "INSIGHT",
+      "title": "Analyze customer demographics such as age, gender, and locat",
+      "reason": "Analyze customer demographics such as age, gender, and location to understand the target market better and tailor marketing strategies accordingly.",
+      "required_metrics": [
+        "age_group",
+        "gender",
+        "location"
+      ],
+      "confidence": "MEDIUM"
+    }
+  ],
+  "session_id": "08b7030b-6655-4451-9eeb-66467a24062f",
+  "top_kpis": [
+    {
+      "label": "Total revenue",
+      "value": 2205000.0,
+      "change": -20.833333333333336,
+      "trend": "decreasing"
+    },
+    {
+      "label": "operating_expenses Growth",
+      "value": 890000.0,
+      "change": 142.85714285714286,
+      "trend": "increasing"
+    },
+    {
+      "label": "amount Volatility",
+      "value": 1623000.0,
+      "change": 65.56445239155939,
+      "trend": "volatile"
+    }
+  ],
+  "data_gaps": [
+    "pricing data (unit prices, costs)",
+    "customer segmentation data",
+    "marketing attribution data"
+  ]
+}
